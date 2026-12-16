@@ -1,7 +1,8 @@
 <!DOCTYPE html><html lang="es"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Catálogo — Alonso Frutas y Verduras #3</title>
+  <title>Inicio — Alonso Frutas y Verduras #3</title>
+  <meta name="description" content="Alonso Frutas y Verduras #3 — Del pueblo para el Pueblo. Frutas, verduras, canastas y despensa frescas en Nosara, Guanacaste, Costa Rica. Pedidos por WhatsApp.">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -111,20 +112,23 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <!-- STICKY HEADER -->
   <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant shadow-sm">
     <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
-      <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-md">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBulsnVqOrG35NLvSg6XaXvKkQUNzGLRQBbBvyIKhJucGv37WPNxnCZIBMozKp3AihCrVyrR2OIItAb3O2KTM6pma4c1DxdT9yUzd1doauQqONmx2H2j-meEwhROxwZaGu5NPDZloXJD_12e8sXfVTwzx3FNb7ZyP55FNY3_3ReZGV62SjfYbb-9ZN3GMYRP2jGli1qqMYB989x3sJcG5Da_zwPXXYcIVl15FuUOh2AuSuqSrOOZOdcG5c" alt="Alonso Frutas y Verduras #3" class="h-14 w-auto object-contain rounded-sm">
+      <!-- Brand Logo -->
+      <a href="#/inicio" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrApW2PkrAQi3USdoLOYjSJHm31tv5DLN82deQ24UvotQzKDHBdPg0Y8TxXAGpJwqZgJY6FIBdZPm9YMQdhyqw6pFdNvRNDCa2nQAP-e1PHt2rqWzMDOxMPnaw0KqbzTsCjp0-t4Pu447f84CpCVzbcsWS827drR-rO_iKXqv-CoxS3sHxIMzhctsmVRfSSILaz41bg0q9B2Wp_tjgfOeshLBJy7LXj0NvbM6Zsc38JFRgi1cG7y9TL6h2U" alt="Alonso Frutas y Verduras #3" class="h-14 w-auto object-contain rounded-sm">
         <div class="hidden sm:flex flex-col">
           <span data-design-text-token="title-md" class="font-title text-title-md text-primary leading-tight">Alonso #3</span>
           <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Nosara, Guanacaste</span>
         </div>
       </a>
 
+      <!-- Desktop Navigation -->
       <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-lg">
-        <a href="index.html" data-i18n="nav_home" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Inicio</a>
-        <a href="productos.html" data-i18n="nav_products" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Productos</a>
-        <a href="catalogo.html" aria-current="page" data-i18n="nav_catalog" data-design-text-token="label-lg" class="font-label text-label-lg text-primary border-b-2 border-tomato-red py-1">Catálogo</a>
+        <a href="#/inicio" data-nav="inicio" data-nav-style="desktop" data-i18n="nav_home" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Inicio</a>
+        <a href="#/productos" data-nav="productos" data-nav-style="desktop" data-i18n="nav_products" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Productos</a>
+        <a href="#/catalogo" data-nav="catalogo" data-nav-style="desktop" data-i18n="nav_catalog" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Catálogo</a>
       </nav>
 
+      <!-- Global Actions: ES|EN Toggle + Cart + Mobile Menu -->
       <div class="flex items-center gap-gutter-sm">
         <div role="group" aria-label="Idioma / Language" class="inline-flex items-center rounded-full bg-surface-container-low border border-outline-variant p-1">
           <button type="button" data-lang-btn="es" onclick="setLanguage(&#39;es&#39;)" class="min-h-[36px] px-3 rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change">ES</button>
@@ -143,6 +147,558 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </div>
   </header>
 
+  <!-- ============ PÁGINA: INICIO ============ -->
+  <div data-page="inicio" class="flex-1 flex-col" style="display:none">
+  <main class="flex-1">
+    <!-- HERO SECTION -->
+    <section class="relative bg-on-surface overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2e0nHVde3tzByiEK2jqnCIPMURp22IMLWfeAW2mDRnkMOedypg4eUkQbhhewvGaDQbtEtbqr6R9SCFGHXIdrBq19p9H4Cb2WWLMphxLPBfsy6tEbFIdq4-FSc9M5wreI08lxpZcIuMGimORKMhFk7KqB0hQqDqeVIBm0QUMcEPM9SHITwXVzAGuWt9k9_yud_3eis7PaGfw3UxTs-7woPBRp9Q1cJmDYis_WOXPU0pK52Vb3A9s1iQko" alt="Sandía roja y amarilla fresca en Alonso Frutas y Verduras #3" class="w-full h-[500px] md:h-[580px] object-cover object-center">
+      <div class="absolute inset-0 bg-on-surface/55"></div>
+      <div class="absolute inset-0 max-w-7xl mx-auto px-page-margin sm:px-gutter-lg flex items-center">
+        <div class="max-w-2xl flex flex-col gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-1.5 rounded-full bg-fresh-container text-on-fresh-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">eco</span>
+            <span data-i18n="hero_badge" data-design-text-token="label-sm">Nosara, Guanacaste · Fresco todos los días</span>
+          </span>
+          <h1 data-i18n="hero_title" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-surface-container-lowest text-balance">
+            Del pueblo para el Pueblo
+          </h1>
+          <p data-i18n="hero_subtitle" data-design-text-token="body-lg" class="font-body text-body-lg text-surface text-pretty max-w-prose">
+            Frutas, verduras y despensa fresquitas, seleccionadas cada mañana para las familias de Nosara. Calidad honesta y trato cercano.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#/productos" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-3 rounded-md bg-tomato-red text-on-tomato-red font-label text-label-lg shadow-sm hover:opacity-90 transition-opacity duration-state-change">
+              <span data-i18n="hero_cta_products" data-design-text-token="label-lg">Ver productos</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="https://wa.me/50684889444" target="_blank" rel="noopener noreferrer" data-component-id="button-whatsapp" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-3 rounded-md bg-whatsapp-green text-on-whatsapp-green font-label text-label-lg shadow-sm hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              <span data-i18n="hero_cta_whatsapp" data-design-text-token="label-lg">Pedir por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6">
+          <div class="rounded-xl overflow-hidden border border-outline-variant shadow-md bg-wood-container p-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBD7K3_BBRlN7haXfwdgT-vm5tOAGx88FQNItjd6WSxpYKGw-nuN2NTFZJkZB68P-MLvO3C7p3xMicXx8RjKIDQpr7kFDjEOm4lvasCHKJpeq4X2IpMQe_mKsEf0yDuRJ0n9N7WQ87RK4dSVzItUwZ7s_BXwidCR14H1EN3NzRiyE9rzRgtqJUZQGMPEfmOI9txqufHTTn8XpwE24iO30zyU0lWYD-WyIdbnE-wbO3mnRQc5jWdyLxRlQE" alt="Exhibición de sandías, piñas y cebollas en mesas de madera en Alonso #3" class="w-full h-80 md:h-[420px] object-cover rounded-lg">
+          </div>
+        </div>
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <span data-i18n="about_eyebrow" data-design-text-token="label-md" class="font-label text-label-md text-whatsapp-green uppercase tracking-wider">Quiénes somos</span>
+          <h2 data-i18n="about_title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary text-balance">
+            Su verdulería de confianza en Nosara
+          </h2>
+          <p data-i18n="about_p1" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+            Somos un negocio local con espíritu de comunidad, dedicado a acercar productos frescos, de buena calidad y a precios justos para cada hogar y cocina de Nosara.
+          </p>
+          <p data-i18n="about_p2" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose">
+            Aquí le atendemos con mucho gusto, como en el barrio de toda la vida: escogemos lo mejor del campo a su mesa y le ayudamos a armar su compra con una sonrisa.
+          </p>
+          <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-wood-container text-on-wood-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">storefront</span>
+              <span data-i18n="about_chip_1" data-design-text-token="label-sm">Gente local sirviendo al pueblo</span>
+            </span>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-fresh-container text-on-fresh-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+              <span data-i18n="about_chip_2" data-design-text-token="label-sm">Frescura garantizada</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ OFRECEMOS (5 cards in a balanced 3+2 desktop grid) -->
+    <section class="bg-surface-container-low py-section border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-sm">
+          <h2 data-i18n="offer_title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary">
+            Qué ofrecemos
+          </h2>
+          <p data-i18n="offer_sub" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Todo pensado para hacer su mandado fácil, completo y fresquito.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-gutter-lg items-stretch">
+          <article class="lg:col-span-2 bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full">
+            <div class="w-12 h-12 rounded-md bg-fresh-container text-on-fresh-container flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">nutrition</span>
+            </div>
+            <h3 data-i18n="offer_1_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Frutas y verduras frescas</h3>
+            <p data-i18n="offer_1_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Surtido diario de temporada, hortalizas, hierbas y tubérculos escogidos a mano.</p>
+          </article>
+
+          <article class="lg:col-span-2 bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full">
+            <div class="w-12 h-12 rounded-md bg-tomato-container text-on-tomato-container flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">shopping_basket</span>
+            </div>
+            <h3 data-i18n="offer_2_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Canastas listas</h3>
+            <p data-i18n="offer_2_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Opciones prácticas para la semana, celebraciones o para descubrir frutas tropicales.</p>
+          </article>
+
+          <article class="lg:col-span-2 bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full">
+            <div class="w-12 h-12 rounded-md bg-wood-container text-on-wood-container flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">kitchen</span>
+            </div>
+            <h3 data-i18n="offer_3_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Carnes y despensa</h3>
+            <p data-i18n="offer_3_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Carnes San Martín empacadas al vacío, huevos de granja y abarrotes esenciales.</p>
+          </article>
+
+          <article class="lg:col-span-3 bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full">
+            <div class="w-12 h-12 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">local_shipping</span>
+            </div>
+            <h3 data-i18n="offer_4_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Delivery en Nosara</h3>
+            <p data-i18n="offer_4_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Llevamos su pedido hasta la puerta de su casa o negocio, o se lo alistamos para retirar.</p>
+          </article>
+
+          <article class="sm:col-span-2 lg:col-span-3 bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm h-full">
+            <div class="w-12 h-12 rounded-md bg-wood-container text-on-wood-container flex items-center justify-center">
+              <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
+            </div>
+            <h3 data-i18n="offer_5_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Venta al detalle y al por mayor</h3>
+            <p data-i18n="offer_5_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Atendemos tanto la compra diaria de su familia como pedidos para restaurantes y sodas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg py-section">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-sm">
+          <h2 data-i18n="why_title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary">
+            Por qué elegirnos
+          </h2>
+          <p data-i18n="why_sub" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Pura vida en cada compra: sencillo, cercano y siempre fresco.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-leaf-green text-headline-md" aria-hidden="true">spa</span>
+            <h3 data-i18n="why_1_t" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Frescura diaria</h3>
+            <p data-i18n="why_1_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Producto recién llegado para que rinda más en su cocina.</p>
+          </div>
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-warm-wood text-headline-md" aria-hidden="true">handshake</span>
+            <h3 data-i18n="why_2_t" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Gente local</h3>
+            <p data-i18n="why_2_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Atención amable y honesta de vecinos de Nosara.</p>
+          </div>
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-tomato-red text-headline-md" aria-hidden="true">sell</span>
+            <h3 data-i18n="why_3_t" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Precios justos</h3>
+            <p data-i18n="why_3_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Buen precio todos los días, sin complicaciones.</p>
+          </div>
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-whatsapp-green text-headline-md" aria-hidden="true">chat</span>
+            <h3 data-i18n="why_4_t" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Pedido fácil por WhatsApp</h3>
+            <p data-i18n="why_4_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Arme su carrito aquí y envíelo directo en un toque.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO PEDIR (3 STEPS) -->
+    <section class="bg-wood-container py-section border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm">
+          <h2 data-i18n="steps_title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-wood-container">
+            Cómo pedir en 3 pasos
+          </h2>
+          <p data-i18n="steps_sub" data-design-text-token="body-md" class="font-body text-body-md text-on-wood-container">
+            Sin cuentas ni contraseñas. Rápido para toda la familia.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary font-label text-label-lg tabular-nums">1</span>
+            <h3 data-i18n="step_1_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Elegí tus productos</h3>
+            <p data-i18n="step_1_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Explorá las canastas listas o el catálogo por kilo, unidad o paquete.</p>
+          </div>
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-whatsapp-green text-on-whatsapp-green font-label text-label-lg tabular-nums">2</span>
+            <h3 data-i18n="step_2_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Enviá tu pedido por WhatsApp</h3>
+            <p data-i18n="step_2_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Tu lista sale lista con el total en colones para confirmar con nosotros.</p>
+          </div>
+          <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-tomato-red text-on-tomato-red font-label text-label-lg tabular-nums">3</span>
+            <h3 data-i18n="step_3_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Retirá en el local o recibilo en tu casa</h3>
+            <p data-i18n="step_3_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pasá por el mercado en Nosara o coordiná el delivery a tu dirección.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIO & DÓNDE ESTAMOS -->
+    <section class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+        <!-- Horario -->
+        <div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-xl shadow-sm flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">schedule</span>
+              <h2 data-i18n="hours_title" data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Horario</h2>
+            </div>
+            <p data-i18n="hours_desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Abiertos todos los días de la semana para que nunca falte lo fresco en su mesa.
+            </p>
+            <div class="divide-y divide-outline-variant border-y border-outline-variant">
+              <div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+                <span data-i18n="hours_wk_label" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Lunes a sábado</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">8:00 am – 7:30 pm</span>
+              </div>
+              <div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+                <span data-i18n="hours_sun_label" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Domingos</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">8:00 am – 6:00 pm</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low rounded-lg p-gutter-md flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-leaf-green text-headline-sm" aria-hidden="true">payments</span>
+            <div>
+              <p data-i18n="hours_pay_title" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Métodos de pago</p>
+              <p data-i18n="hours_pay_list" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Efectivo · SINPE Móvil · Tarjeta</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dónde estamos -->
+        <div class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden shadow-sm flex flex-col justify-between">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsuD1j5uYmdQBOMzMJrwl3wyr3iPOf2c7h2OeMDgLIFqvLXaytEif1FfuLqTcMMWCus6VZ3OGafYCOVN1IUq9eaLT9cYije8LaqXGeJTA-_BQmxwjOXn8ZvYfTc-EWZF4MjmtoqbkmBggu1p6WTnomQ81yQSJoZ6Ov-u_96DMgCirutxABNRdqx_q0MtPXxanhe5F1TN4wzwhUTSGq1x16pQcKvySmj0I4c_dmUIgQKQ8UaDtnhVKzcA" alt="Fachada de Alonso Frutas y Verduras #3 y camión de reparto" class="w-full h-56 object-cover">
+          <div class="p-gutter-xl flex flex-col gap-gutter-md flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-tomato-red text-headline-sm" aria-hidden="true">location_on</span>
+                <h2 data-i18n="location_title" data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Dónde estamos</h2>
+              </div>
+              <p data-i18n="location_desc" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Nosara, Guanacaste, Costa Rica. Fácil acceso y parqueo frente al local.
+              </p>
+            </div>
+            <a href="https://maps.app.goo.gl/7hAUaXSjd8NX1Ugz7?g_st=iw" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-3 rounded-md bg-primary text-on-primary font-label text-label-lg shadow-sm hover:opacity-90 transition-opacity duration-state-change self-start">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+              <span data-i18n="location_btn" data-design-text-token="label-lg">Cómo llegar</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMUNIDAD ALONSO (Purple highlight) -->
+    <section class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg pb-section">
+      <div class="bg-royal-purple text-on-royal-purple rounded-xl p-gutter-xl md:p-12 shadow-md flex flex-col md:flex-row items-center justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-xl text-center md:text-left">
+          <span class="inline-flex items-center gap-gutter-xs self-center md:self-start px-3 py-1 rounded-full bg-surface-container-lowest text-royal-purple font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">groups</span>
+            <span data-i18n="comm_badge" data-design-text-token="label-sm">Comunidad Alonso</span>
+          </span>
+          <h2 data-i18n="comm_title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-royal-purple">
+            Enterate primero de las novedades y ofertas.
+          </h2>
+          <p data-i18n="comm_desc" data-design-text-token="body-md" class="font-body text-body-md text-primary-container">
+            Unite a nuestro grupo de WhatsApp para recibir los precios de la semana, fruta recién llegada y canastas especiales.
+          </p>
+        </div>
+
+        <!-- Desktop QR -->
+        <a href="https://wa.me/50684889444?text=Hola%2C%20quiero%20unirme%20al%20grupo%20de%20la%20Comunidad%20Alonso" target="_blank" rel="noopener noreferrer" class="hidden md:flex flex-col items-center gap-gutter-sm bg-surface-container-lowest text-on-surface p-gutter-md rounded-lg shadow-sm shrink-0 hover:opacity-95 transition-opacity">
+          <svg width="128" height="128" viewBox="0 0 128 128" fill="none" aria-label="Código QR grupo WhatsApp Comunidad Alonso" class="rounded-sm">
+            <rect width="128" height="128" fill="#FFFFFF"></rect>
+            <rect x="12" y="12" width="36" height="36" rx="4" stroke="#4B2A8C" stroke-width="6"></rect>
+            <rect x="24" y="24" width="12" height="12" fill="#4B2A8C"></rect>
+            <rect x="80" y="12" width="36" height="36" rx="4" stroke="#4B2A8C" stroke-width="6"></rect>
+            <rect x="92" y="24" width="12" height="12" fill="#4B2A8C"></rect>
+            <rect x="12" y="80" width="36" height="36" rx="4" stroke="#4B2A8C" stroke-width="6"></rect>
+            <rect x="24" y="92" width="12" height="12" fill="#4B2A8C"></rect>
+            <rect x="58" y="16" width="10" height="10" fill="#1F3A8A"></rect>
+            <rect x="58" y="34" width="10" height="10" fill="#1F3A8A"></rect>
+            <rect x="16" y="58" width="10" height="10" fill="#1F3A8A"></rect>
+            <rect x="34" y="58" width="10" height="10" fill="#1F3A8A"></rect>
+            <rect x="56" y="56" width="16" height="16" rx="3" fill="#3E8E41"></rect>
+            <rect x="82" y="58" width="10" height="10" fill="#1F3A8A"></rect>
+            <rect x="102" y="58" width="10" height="10" fill="#1F3A8A"></rect>
+            <rect x="58" y="82" width="10" height="10" fill="#1F3A8A"></rect>
+            <rect x="82" y="82" width="12" height="12" fill="#1F3A8A"></rect>
+            <rect x="102" y="82" width="12" height="12" fill="#1F3A8A"></rect>
+            <rect x="82" y="102" width="12" height="12" fill="#1F3A8A"></rect>
+            <rect x="102" y="102" width="12" height="12" fill="#1F3A8A"></rect>
+          </svg>
+          <span data-i18n="comm_qr_caption" data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Escanear o hacer clic</span>
+        </a>
+
+        <!-- Mobile Button -->
+        <a href="https://wa.me/50684889444?text=Hola%2C%20quiero%20unirme%20al%20grupo%20de%20la%20Comunidad%20Alonso" target="_blank" rel="noopener noreferrer" class="flex md:hidden items-center justify-center gap-gutter-sm w-full min-h-[48px] px-gutter-lg py-3 rounded-md bg-whatsapp-green text-on-whatsapp-green font-label text-label-lg shadow-sm">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+          <span data-i18n="comm_mobile_btn" data-design-text-token="label-lg">Unirme al grupo</span>
+        </a>
+      </div>
+    </section>
+  </main>
+  </div>
+
+  <!-- ============ PÁGINA: PRODUCTOS ============ -->
+  <div data-page="productos" class="flex-1 flex-col" style="display:none">
+  <main class="flex-1">
+    <!-- PAGE HEADER WITH PRODUCE DISPLAY PHOTO -->
+    <section class="relative bg-on-surface overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBD7K3_BBRlN7haXfwdgT-vm5tOAGx88FQNItjd6WSxpYKGw-nuN2NTFZJkZB68P-MLvO3C7p3xMicXx8RjKIDQpr7kFDjEOm4lvasCHKJpeq4X2IpMQe_mKsEf0yDuRJ0n9N7WQ87RK4dSVzItUwZ7s_BXwidCR14H1EN3NzRiyE9rzRgtqJUZQGMPEfmOI9txqufHTTn8XpwE24iO30zyU0lWYD-WyIdbnE-wbO3mnRQc5jWdyLxRlQE" alt="Productos frescos en Alonso Frutas y Verduras #3" class="w-full h-64 md:h-80 object-cover object-center">
+      <div class="absolute inset-0 bg-on-surface/60"></div>
+      <div class="absolute inset-0 max-w-7xl mx-auto px-page-margin sm:px-gutter-lg flex items-center">
+        <div class="max-w-2xl flex flex-col gap-gutter-sm">
+          <h1 data-i18n="prod_title" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-surface-container-lowest">
+            Nuestros Productos
+          </h1>
+          <p data-i18n="prod_intro" data-design-text-token="body-lg" class="font-body text-body-lg text-surface text-pretty">
+            Todo lo que su mesa necesita, fresquito y a buen precio.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES GRID -->
+    <section class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg py-section flex flex-col gap-gutter-xl">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+        <div>
+          <h2 data-i18n="cat_heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary">
+            Explore por categoría
+          </h2>
+          <p data-i18n="cat_sub" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Toque cualquier sección para ver los precios y agregar al carrito.
+          </p>
+        </div>
+        <a href="#/catalogo" data-i18n="cat_view_all" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-tomato-red hover:underline underline-offset-4 shrink-0">
+          <span>Ver catálogo completo</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <a href="#/catalogo?cat=frutas" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-state-change flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyG7AEMDEN2DDxubB9vfLxkPF5cH8cm1AT4FrA1xVx3RkKk5O0exgHkE41RkbGBFeOAeQ7i4qD6o-x_CG9QNnEWfLNu1g4xXUe0riHO8SjCxZVqorti2VNqdXL0_Z_VAKWyGzScQG_zxiLv_xHS1PFw4Gad_NXy9iRshMhEBDG7_8NBYwnwu12kBVlqgIzkCmphJGRiTujvuZ9Mlp-HxL4Hy6EShl4LWfYYYcgBU6B2rRoyRtCp3yz3wHD" alt="Frutas frescas" class="w-full h-44 object-cover">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm flex-1">
+            <div>
+              <h3 data-i18n="cat_1_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Frutas</h3>
+              <p data-i18n="cat_1_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Dulces, jugosas y de temporada</p>
+            </div>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="#/catalogo?cat=verduras" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-state-change flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCen3itQk5DyE5uojsspuSeM8aa6Ds5iBWsqqSblMxnSZP7IfwE1CBLBWl49OTJASVz8Kl8MIf-m-h1qtwnPHQ2YOnGyc-7citblE5miVrRBhq1gSAvtbusB34p2nnfOIXX0kMkRSo4YrVmYDLZg-3xUEDBzjLoTm8qpGgbEIt2NTfNL86nOhoo_DsdAPCV5ro4gjdhZJD2VUOE-W4hzKLkXI5FoZ9iXP01L0MCotzJTXbGrBHXblF5aCS0OJM" alt="Verduras frescas" class="w-full h-44 object-cover">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm flex-1">
+            <div>
+              <h3 data-i18n="cat_2_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Verduras</h3>
+              <p data-i18n="cat_2_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">La base fresca para su cocina diaria</p>
+            </div>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="#/catalogo?cat=hortalizas" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-state-change flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5kzsetKfZNGnhZMTgVUrKRaKZ9YKtxy9OhdVk7naDaVPYcLMkuCy33Pn8304mvVg4Zb1YWn82yHmqYwThDQdebcAhxPmPzi1RnxvNSO4g9Eoo0XQRRnJjSaum9bClXCwySy_yxIvs8hCJ1P8q4iaxIHueXT-ECChfp1wK0cTlfLS7hKg-OCi-WLLjEG1wOL7-fcD0oi0hN3UF2lzH9YqxwLYJ-l0waC7Abzf38GNSTVbc3EcT3RNG" alt="Hortalizas y hierbas" class="w-full h-44 object-cover">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm flex-1">
+            <div>
+              <h3 data-i18n="cat_3_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Hortalizas y hierbas</h3>
+              <p data-i18n="cat_3_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Hojas verdes, culantro y sabores frescos</p>
+            </div>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="#/catalogo?cat=tuberculos" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-state-change flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYzGTGEMrvb81Qr5yKYX6B1dnIO1tTuP29Ww6h-E0TDH8YF54VQW24rnT8H_svznwXJcRV1UykRc75BituMPlQiGc9ee10iiXYz9r1X7SfueSZ-AkaLAim7Ff6gonrGdXmNBIVl3J2PKH98EELbxUXgOaojegNHo35lME5ygg-jRRnIAdu-Qchmms7-TC1b-hAGWPctf5BYF7Ix8v5GzhxKYlwX6OZI0hWczXfgqinFXBbN-UyhkM" alt="Tubérculos" class="w-full h-44 object-cover">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm flex-1">
+            <div>
+              <h3 data-i18n="cat_4_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Tubérculos</h3>
+              <p data-i18n="cat_4_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Papa, yuca, camote y raíces del campo</p>
+            </div>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="#/catalogo?cat=huevos" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-state-change flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDmjLwKLz7PZ8BrUJeiGMNThIlavzf4LylGOvHd_7KmcLoWq_ryNteIK_tnGocMZyYnQvro3l1xXrnyxyo_Et7TRsivsO2-137Le0GdohQWTlXzPZWOO-opPBSaA7pwe_sQgOVVg2tYl3eQrROllzkLUHN8LrlE_nrU7gRzrPBtBXf6vL453KhCxQwiNvMN8Ucwp0n8nh5KHCEV0ItqjmmkiwY687q5pedQ-n_dF6GXLEYNhg" alt="Huevos frescos" class="w-full h-44 object-cover">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm flex-1">
+            <div>
+              <h3 data-i18n="cat_5_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Huevos</h3>
+              <p data-i18n="cat_5_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Frescos de granja, por docena o cartón</p>
+            </div>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="#/catalogo?cat=carnes" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-state-change flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsra7X6pfU0ZQ7QEEMov95PfdulmWTCJ2VStggcqHb7h3uceq_FfqoAJyP55cveRlrcojlTFBsMkoZnhWpu2ZS2OuC4uYCHyLy5xx560yCrcNp6xSI02H-xSHVeDfmwZg8IcfEAtrfRfgq2Z4RJ325lBcU2967JBAbwoFYkw4ublSAuSQv3lhYFAyyPekuQG3GWt6d5SBROfZfudxLigu4fu5vbIjxH0tw_4nRH245Rtbhiw" alt="Carnes San Martín" class="w-full h-44 object-cover">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm flex-1">
+            <div>
+              <h3 data-i18n="cat_6_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Carnes</h3>
+              <p data-i18n="cat_6_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Empacadas al vacío, listas para llevar</p>
+            </div>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="#/catalogo?cat=despensa" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-state-change flex flex-col h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMjcbJcPX6HHnKWwG5IRsjMr6D4U_sMIVjN4RytBmOOX05Hlu74ywHUBaHAojbMzDgZQ1pSXd-wKWo-NGSU1xiozGkKaI_LH4OtCKWZayRy8Pftels1yCPbuLHd_XHKHN8JQClBHpvFqsAzEvozlSdrkEj4D8ASSXy9fNHYJDmmMpyLK_n7sbOflx7dA8bYHx5aArb7s1WaUVMsfPxADhlhv82rx9n2t9jjjkxk-lmb4-mlXQqYSdWglU" alt="Estante de despensa en Alonso Frutas y Verduras #3" class="w-full h-44 object-cover">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm flex-1">
+            <div>
+              <h3 data-i18n="cat_7_t" data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface group-hover:text-primary">Despensa</h3>
+              <p data-i18n="cat_7_d" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Arroz, frijoles, salsa Lizano, aceite, café y básicos del hogar</p>
+            </div>
+            <span class="material-symbols-outlined text-primary" aria-hidden="true">arrow_forward</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- FEATURED PRE-MADE BASKETS -->
+    <section class="bg-surface-container-low py-section border-y border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-sm">
+          <span class="inline-flex items-center gap-gutter-xs self-start px-3 py-1 rounded-full bg-royal-purple text-on-royal-purple font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">shopping_basket</span>
+            <span data-i18n="baskets_badge" data-design-text-token="label-sm">Elección en un toque</span>
+          </span>
+          <h2 data-i18n="baskets_title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary">
+            Canastas listas para su hogar
+          </h2>
+          <p data-i18n="baskets_sub" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Armadas con lo mejor del día para ahorrarle tiempo.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Canasta 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm flex flex-col justify-between h-full">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0zLGzTJ2aUGwOst_NZpmlONIv8vytweOP2MkXQgeBXzvL3FxQZGSVcEa3epJ50qrXwJ5vWvkImBhgSHMGsISm-kB1I_tmLlK7UgWPqOQW_Cu1CHNaG89H3XA95wBP1AKJTMfEaoEBKk6MZzjLvMjl2KGRpGuI01zyRWVmIM_XL7d4jALGGU8wLaIxIyDvlF236a9M69Ba0XMW1cQ0i309vZUjOkAGk1Qr54p6n00qPrxCFDM" alt="Canasta de Todos los Días" class="w-full h-56 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-i18n="b1_t" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Canasta de Todos los Días</h3>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums shrink-0">₡12,500</span>
+                </div>
+                <p data-i18n="b1_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Frutas y verduras típicas para la cocina diaria costarricense.</p>
+                <ul class="text-body-sm text-on-surface-variant space-y-1 pt-1 list-disc list-inside" data-i18n-list="b1_list">
+                  <li>Tomate, cebolla, papa y zanahoria</li>
+                  <li>Chayote tierno y plátano maduro</li>
+                  <li>Banano, limón mesino y culantro</li>
+                </ul>
+              </div>
+            </div>
+            <footer class="p-gutter-lg pt-0">
+              <button type="button" onclick="addBasket(&#39;basket-daily&#39;, &#39;Canasta de Todos los Días&#39;, &#39;Everyday Costa Rican Basket&#39;, 12500)" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-md py-2.5 rounded-md bg-tomato-red text-on-tomato-red font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-i18n="add_to_cart" data-design-text-token="label-lg">Agregar al carrito</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Canasta 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm flex flex-col justify-between h-full">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcHQNRUjDtb6FY4PzHZTN-e98UR5HQfktbKaYzfcYpT22npDFIYAkHZZUulriGWSBO-sU_x8_yoVApWouhGfQb842lpeNDAcAHsQr9Wbvnuj3JUz2lA7a7q_6mHQbDnAi5aySCGkl3VENnbLJ8jwTpbALYrwTaM9QRPhEx3WdR4UKqqviiHAjJaRObg20bKFucbqOKwiQe-EzpiyeDDA6yQ19F9IUufbsQwxtcvFA7E_P69CgGARWnfzQ" alt="Canasta Navideña" class="w-full h-56 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-i18n="b2_t" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Canasta Navideña</h3>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums shrink-0">₡18,900</span>
+                </div>
+                <p data-i18n="b2_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Ingredientes tradicionales para tamales y platillos navideños de Guanacaste.</p>
+                <ul class="text-body-sm text-on-surface-variant space-y-1 pt-1 list-disc list-inside" data-i18n-list="b2_list">
+                  <li>Hojas de plátano y masa fresca</li>
+                  <li>Chile dulce, ajo, cebolla y culantro</li>
+                  <li>Papa, zanahoria y condimentos típicos</li>
+                </ul>
+              </div>
+            </div>
+            <footer class="p-gutter-lg pt-0">
+              <button type="button" onclick="addBasket(&#39;basket-christmas&#39;, &#39;Canasta Navideña&#39;, &#39;Guanacaste Christmas Basket&#39;, 18900)" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-md py-2.5 rounded-md bg-tomato-red text-on-tomato-red font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-i18n="add_to_cart" data-design-text-token="label-lg">Agregar al carrito</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Canasta 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-lg border border-outline-variant overflow-hidden shadow-sm flex flex-col justify-between h-full">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCz5EaEoak-3XzBV4R-CFOIKU59sJOXZeAozKDzVhqKBMxDmE_YqEGhaXONHRS2g70V6GDYoOz72DOB1-1hsEfz2KGxz98kT8P7IW3z5mrRm6EtdYNSsO7nRu2Nz2QoNsuVoZGYLwY3QojJRP60Nscd8dKaLdO38p6lFpyiUCIFgeKACh6TlstzTYpBuhNNa5YEmNHy38knls7ZbfZexwcrF6h9wmEv0CCxhgBREOBUXOlGJ-knfA" alt="Canasta Exótica" class="w-full h-56 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-i18n="b3_t" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Canasta Exótica</h3>
+                  <span data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums shrink-0">₡15,500</span>
+                </div>
+                <p data-i18n="b3_d" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Frutas tropicales y poco comunes que encantan a quienes nos visitan.</p>
+                <ul class="text-body-sm text-on-surface-variant space-y-1 pt-1 list-disc list-inside" data-i18n-list="b3_list">
+                  <li>Mamón chino, maracuyá y carambola</li>
+                  <li>Papaya dulce, mango y piña madura</li>
+                  <li>Selección tropical de temporada</li>
+                </ul>
+              </div>
+            </div>
+            <footer class="p-gutter-lg pt-0">
+              <button type="button" onclick="addBasket(&#39;basket-exotic&#39;, &#39;Canasta Exótica&#39;, &#39;Tropical Exotic Fruit Basket&#39;, 15500)" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-md py-2.5 rounded-md bg-tomato-red text-on-tomato-red font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-i18n="add_to_cart" data-design-text-token="label-lg">Agregar al carrito</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+
+        <!-- Custom basket note -->
+        <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p data-i18n="baskets_note" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface">
+            ¿Quiere cambiar algo? Escríbanos por WhatsApp y la armamos a su gusto.
+          </p>
+          <a href="https://wa.me/50684889444?text=Hola%2C%20quisiera%20personalizar%20una%20canasta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-2.5 rounded-md bg-whatsapp-green text-on-whatsapp-green font-label text-label-lg shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-i18n="hero_cta_whatsapp" data-design-text-token="label-lg">Pedir por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARNES SAN MARTÍN AUTHORIZED POINT OF SALE -->
+    <section class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg py-section">
+      <div class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden shadow-sm grid grid-cols-1 md:grid-cols-12 items-center">
+        <div class="md:col-span-5 h-64 md:h-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsra7X6pfU0ZQ7QEEMov95PfdulmWTCJ2VStggcqHb7h3uceq_FfqoAJyP55cveRlrcojlTFBsMkoZnhWpu2ZS2OuC4uYCHyLy5xx560yCrcNp6xSI02H-xSHVeDfmwZg8IcfEAtrfRfgq2Z4RJ325lBcU2967JBAbwoFYkw4ublSAuSQv3lhYFAyyPekuQG3GWt6d5SBROfZfudxLigu4fu5vbIjxH0tw_4nRH245Rtbhiw" alt="Carnes San Martín empacadas al vacío" class="w-full h-full object-cover">
+        </div>
+        <div class="md:col-span-7 p-gutter-xl flex flex-col gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-xs self-start px-3 py-1 rounded-full bg-tomato-container text-on-tomato-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+            <span data-i18n="meat_badge" data-design-text-token="label-sm">Calidad certificada</span>
+          </span>
+          <h2 data-i18n="meat_title" data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">
+            Punto de venta autorizado de Carnes San Martin
+          </h2>
+          <p data-i18n="meat_desc" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">
+            Carnes empacadas al vacío, frescas y listas para cocinar o congelar con toda tranquilidad.
+          </p>
+          <div>
+            <a href="#/catalogo?cat=carnes" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-2.5 rounded-md bg-primary text-on-primary font-label text-label-lg">
+              <span data-i18n="meat_btn" data-design-text-token="label-lg">Ver cortes disponibles</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  </div>
+
+  <!-- ============ PÁGINA: CATALOGO ============ -->
+  <div data-page="catalogo" class="flex-1 flex-col" style="display:none">
   <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin sm:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-lg">
     <!-- HEADER & SEARCH -->
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
@@ -171,26 +727,30 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Populated by JS -->
     </div>
   </main>
+  </div>
 
   <!-- FOOTER -->
   <footer class="bg-primary text-on-primary mt-auto">
     <div class="max-w-7xl mx-auto px-page-margin sm:px-gutter-lg py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
       <div class="flex flex-col gap-gutter-sm">
-        <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary text-balance">ALONSO · Frutas y Verduras #3</p>
+        <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">ALONSO · Frutas y Verduras #3</p>
         <p data-i18n="footer_slogan" data-design-text-token="body-md" class="font-body text-body-md text-primary-container">Del pueblo para el Pueblo</p>
         <p data-i18n="footer_loc" data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">Nosara, Guanacaste, Costa Rica</p>
       </div>
+
       <div class="flex flex-col gap-gutter-xs">
         <h3 data-i18n="footer_hours_h" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary mb-1">Horario</h3>
         <p data-i18n="footer_hours_1" data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">Lunes a sábado: 8:00 am – 7:30 pm</p>
         <p data-i18n="footer_hours_2" data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">Domingos: 8:00 am – 6:00 pm</p>
       </div>
+
       <div class="flex flex-col gap-gutter-xs">
         <h3 data-i18n="footer_contact_h" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary mb-1">Contacto y ubicación</h3>
         <a href="https://maps.app.goo.gl/7hAUaXSjd8NX1Ugz7?g_st=iw" target="_blank" rel="noopener noreferrer" data-i18n="footer_maps" class="font-body text-body-sm text-primary-container hover:text-on-primary underline underline-offset-4">Cómo llegar (Google Maps)</a>
         <a href="https://wa.me/50684889444" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-primary-container hover:text-on-primary underline underline-offset-4">WhatsApp: +506 8488 9444</a>
         <a href="https://www.instagram.com/frutasyverdurasalonso3" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-primary-container hover:text-on-primary underline underline-offset-4">Instagram: @frutasyverdurasalonso3</a>
       </div>
+
       <div class="flex flex-col gap-gutter-xs">
         <h3 data-i18n="footer_pay_h" data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary mb-1">Métodos de pago</h3>
         <p data-i18n="footer_pay_list" data-design-text-token="body-sm" class="font-body text-body-sm text-primary-container">Efectivo · SINPE Móvil · Tarjeta</p>
@@ -208,33 +768,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <dialog id="mobile-menu-dialog" class="m-0 ml-auto h-full max-h-full w-full max-w-xs bg-surface-container-lowest text-on-surface p-0 shadow-xl backdrop:bg-on-surface/50">
     <div class="flex flex-col h-full">
       <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-outline-variant">
-        <span class="font-title text-title-md text-primary">Alonso #3</span>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Alonso #3</span>
         <button type="button" onclick="closeMobileMenu()" aria-label="Cerrar menú" class="w-11 h-11 rounded-full bg-surface-container-low inline-flex items-center justify-center">
           <span class="material-symbols-outlined" aria-hidden="true">close</span>
         </button>
       </header>
       <nav class="p-gutter-lg flex flex-col gap-gutter-sm">
-        <a href="index.html" data-i18n="nav_home" class="min-h-[44px] px-gutter-md rounded-md text-on-surface hover:bg-surface-container-low font-label text-label-lg flex items-center">Inicio</a>
-        <a href="productos.html" data-i18n="nav_products" class="min-h-[44px] px-gutter-md rounded-md text-on-surface hover:bg-surface-container-low font-label text-label-lg flex items-center">Productos</a>
-        <a href="catalogo.html" data-i18n="nav_catalog" class="min-h-[44px] px-gutter-md rounded-md bg-primary-container text-on-primary-container font-label text-label-lg flex items-center">Catálogo</a>
+        <a href="#/inicio" data-i18n="nav_home" data-nav="inicio" data-nav-style="mobile" onclick="closeMobileMenu()" class="min-h-[44px] px-gutter-md rounded-md text-on-surface hover:bg-surface-container-low font-label text-label-lg flex items-center">Inicio</a>
+        <a href="#/productos" data-i18n="nav_products" data-nav="productos" data-nav-style="mobile" onclick="closeMobileMenu()" class="min-h-[44px] px-gutter-md rounded-md text-on-surface hover:bg-surface-container-low font-label text-label-lg flex items-center">Productos</a>
+        <a href="#/catalogo" data-i18n="nav_catalog" data-nav="catalogo" data-nav-style="mobile" onclick="closeMobileMenu()" class="min-h-[44px] px-gutter-md rounded-md text-on-surface hover:bg-surface-container-low font-label text-label-lg flex items-center">Catálogo</a>
       </nav>
     </div>
   </dialog>
 
-  <!-- CART & CHECKOUT DRAWER -->
+  <!-- CART & CHECKOUT DRAWER --><!-- CART & CHECKOUT DRAWER -->
   <dialog id="cart-drawer" data-component-id="drawer-right" data-component-type="drawer" data-component-variant="right" aria-labelledby="cart-drawer-title" class="m-0 ml-auto h-full max-h-full w-full md:max-w-md bg-surface-container-lowest text-on-surface p-0 shadow-xl backdrop:bg-on-surface/50">
     <div class="flex flex-col h-full">
       <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-outline-variant shrink-0">
-        <h2 id="cart-drawer-title" data-i18n="cart_title" class="font-headline text-headline-sm text-primary">Su carrito</h2>
+        <h2 id="cart-drawer-title" data-i18n="cart_title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-primary">Su carrito</h2>
         <button type="button" onclick="closeCartDrawer()" aria-label="Cerrar carrito" class="w-11 h-11 rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container inline-flex items-center justify-center">
           <span class="material-symbols-outlined" aria-hidden="true">close</span>
         </button>
       </header>
-      <div id="cart-drawer-body" class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-lg"></div>
+
+      <div id="cart-drawer-body" class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Populated by JS -->
+      </div>
     </div>
   </dialog>
 
-  <script data-stitch-original-script="33d1e71f8a2da872===../../images/prod_tomate_cebolla.jpg|||bec91ae3a8eacad6===../../uploads/whatsapp-image-2026-12-10-at-9-46-29-am-7d26f0.jpg|||51ec2402dff5bde7===../../images/cat_tuberculos.jpg|||4a5dcbe71f739db7===../../images/basket_daily.jpg|||185c407227528074===../../images/cat_hortalizas.jpg|||cacd533712fe7808===../../images/prod_banano_platano.jpg|||cacd533712fe7808===../../images/prod_banano_platano.jpg|||bec91ae3a8eacad6===../../uploads/whatsapp-image-2026-12-10-at-9-46-29-am-7d26f0.jpg|||5f4a702c79574657===../../uploads/whatsapp-image-2026-12-10-at-9-46-29-am-9535d3.jpg|||edb5e774e006f05a===../../images/prod_papaya_mango.jpg|||edb5e774e006f05a===../../images/prod_papaya_mango.jpg|||713a95fd7198fe55===../../images/prod_aguacate_limon.jpg|||713a95fd7198fe55===../../images/prod_aguacate_limon.jpg|||185c407227528074===../../images/cat_hortalizas.jpg|||d705f4f226337331===../../images/cat_huevos.jpg|||64b56527f2739fdd===../../images/cat_carnes.jpg|||64b56527f2739fdd===../../images/cat_carnes.jpg|||fad5073fa10b6e2f===../../uploads/whatsapp-image-2026-12-10-at-9-46-29-am-7756c9.jpg|||fad5073fa10b6e2f===../../uploads/whatsapp-image-2026-12-10-at-9-46-29-am-7756c9.jpg|||fad5073fa10b6e2f===../../uploads/whatsapp-image-2026-12-10-at-9-46-29-am-7756c9.jpg|||fad5073fa10b6e2f===../../uploads/whatsapp-image-2026-12-10-at-9-46-29-am-7756c9.jpg|||fad5073fa10b6e2f===../../uploads/whatsapp-image-2026-12-10-at-9-46-29-am-7756c9.jpg">
+  <script>
     const CATEGORIES = [
       { id: 'todos', es: 'Todos', en: 'All' },
       { id: 'frutas', es: 'Frutas', en: 'Fruits' },
@@ -247,69 +810,304 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     ];
 
     const PRODUCTS = [
-      { id: 'tomate', cat: 'verduras', name: 'Tomate maduro', nameEn: 'Ripe Tomatoes', unit: 'kg', unitEn: 'kg', price: 1250, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAvFzHRyuNO9JFwzOZ2rstJNOGyKPf27f9BtvkEJJOg0ZZVslitrOL_Y5mQWn4Qw_Pik94-T9e8e-spt1b-DJFs_nMMlFg4yw4gmB6odRHghczFh0roB_tFcMDBbRDMBrlq4GRVXnmG55S7OtPCgE4T0uBJvJleIJCLKPIzKs10ZbaEN3mOArifGDFm29ModnN_qk48Yco77_eXDLt2pPY50CVhAqTNUCEl8WzjXHfQ5YMCaj36RMSqdLl0vEM' },
-      { id: 'cebolla', cat: 'verduras', name: 'Cebolla blanca', nameEn: 'White Onions', unit: 'kg', unitEn: 'kg', price: 1100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAF0Oyob5PYi1Da_QRoDxM-8iznodYfT34o0NxEiY89t95YHsAmUq1ag-OzOM7W5pcyAlauptmzihTdwaCI6jM6S5Oy3x-yR01vnpwa9Y6c3lLE2tJ_GK4TLAt0TA7gTU3LHFZV1y3Ff4Icp4kWxklnWP3JRi2_IrQ0gFVI5lmxVYOfuhf7wLW3X-xsTPhKkIAeOpjzWkCMmZjYQV8Xa2NOpb464XQkF_yXXkdX_aL2gshzFC_jL34DQeM' },
-      { id: 'papa', cat: 'tuberculos', name: 'Papa blanca', nameEn: 'White Potatoes', unit: 'kg', unitEn: 'kg', price: 1300, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCAA-VTCijH_rujnR7tRfhHBsvahZaaKSdZ-SCiZ9ivBVAZqOfq0zMqAB-5GzOy8xidt69fY7ZMeh870HdXc5rpX5P1FR3ms_3E3UA0zNP8Yx6TSNQv1ah07ZS0cDWzPGiW11xl23eSDuJoMA3_s13ah_UTQDbcpl2ayUgRHii5kWnNx80O4tNyw7KgEToVXni_8kJWdiW4uJN2SsccpLyDLJUrSA9pnWvgtJXHw4UfCYiWj8lKP_A' },
-      { id: 'zanahoria', cat: 'verduras', name: 'Zanahoria fresca', nameEn: 'Fresh Carrots', unit: 'kg', unitEn: 'kg', price: 950, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDnlAxDhFTtp3_Qijmk4RZabl6JzNxcS6aAQZAlk_0iupdKBCDYIqmyZ7KSAMS7DcRNXj1EAXKT2hVYKRVCew8R7iWqgO-e3JUN1pbMq4oZj0dHF-mTojzlg1y5IbBvP5UDatcIODHI2PKWtWzRTyTGGffUE-4XPx7RPpPxVVA2BqiwkPp3f2JqW4XZXWyLmwZ2mNVPWEvhNX0z4ksPKNJe8IbGJkgD8fqRYWH_IA0eAdx5nBU' },
-      { id: 'chayote', cat: 'verduras', name: 'Chayote tierno', nameEn: 'Tender Chayote', unit: 'unidad', unitEn: 'each', price: 450, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB7fMNHwLvkZzgXak6i3FOTBQXQpsyloYuj9EEZggnZqSf9wLB6TJtnZJWYC74F3yCZ8C3hIxsm7WAVXXksDPuP0RkaGjIJRVwHKBSQJZuGeW7YAwnA8dFzvOeZI790zJ4XQ2PxtztV3OFwXwXAMCFjmT5Dx9oRAsj1MEKNA4BTj-1TAT8ppkEmniYi_BxnndNr_NVkC2OgqLAynjDZrwoyMFuaWLtDcRYaPcFP83TesMiRcXi9eA0w' },
-      { id: 'platano', cat: 'verduras', name: 'Plátano maduro', nameEn: 'Ripe Plantain', unit: 'unidad', unitEn: 'each', price: 350, img: 'https://lh3.googleusercontent.com/aida/ALJJyrADkga5Meb9Be-Erfj6ySSx1DkZBA0tKycN0inkDkmtm657UJvgFQndGqVlcr_nM5mxAS1n1BqtQoVI8uGrqdaQuPeMOH__ii8z8FJHMaG89N2SY-2WomY3DY9XFD2-h5ZgnQVwgE-3aXX5ocqjsPrU0zRpvt-tEExB0-rGlvAa-CPdoQ98joQ4JEOXhBs0jgWqadmQORBH1Od--tVbkHGZbz9t3Z1tRhLRVIIFfLnGYfGcVcLX-O6KwpMyARY' },
-      { id: 'banano', cat: 'frutas', name: 'Banano criollo', nameEn: 'Sweet Bananas', unit: 'kg', unitEn: 'kg', price: 850, img: 'https://lh3.googleusercontent.com/aida/ALJJyrADkga5Meb9Be-Erfj6ySSx1DkZBA0tKycN0inkDkmtm657UJvgFQndGqVlcr_nM5mxAS1n1BqtQoVI8uGrqdaQuPeMOH__ii8z8FJHMaG89N2SY-2WomY3DY9XFD2-h5ZgnQVwgE-3aXX5ocqjsPrU0zRpvt-tEExB0-rGlvAa-CPdoQ98joQ4JEOXhBs0jgWqadmQORBH1Od--tVbkHGZbz9t3Z1tRhLRVIIFfLnGYfGcVcLX-O6KwpMyARY' },
-      { id: 'pina', cat: 'frutas', name: 'Piña dulce', nameEn: 'Sweet Pineapple', unit: 'unidad', unitEn: 'each', price: 1650, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAF0Oyob5PYi1Da_QRoDxM-8iznodYfT34o0NxEiY89t95YHsAmUq1ag-OzOM7W5pcyAlauptmzihTdwaCI6jM6S5Oy3x-yR01vnpwa9Y6c3lLE2tJ_GK4TLAt0TA7gTU3LHFZV1y3Ff4Icp4kWxklnWP3JRi2_IrQ0gFVI5lmxVYOfuhf7wLW3X-xsTPhKkIAeOpjzWkCMmZjYQV8Xa2NOpb464XQkF_yXXkdX_aL2gshzFC_jL34DQeM' },
-      { id: 'sandia', cat: 'frutas', name: 'Sandía fresca', nameEn: 'Fresh Watermelon', unit: 'kg', unitEn: 'kg', price: 480, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCuUZgqkr7-25_27b00rX51yQflIVJYSVpAwWSEivDRDkwageErqfBXL-qZT7Nh1qe_X3JQirQE1u4epbSEh5QLjpbMKsLSnBZ5Dc37BcMZbIZtsECHa4BZt7y9Jah112y-K8k-hWCn7h24tm2D_WnDrHBGd0LGa8UcuBlmlNKw53Cl_yh4lq09Bje-AB0aTeB5mMUwCZXuz7Q5jzRjJ9Yiu58VQ8pjk2QqBvsNdQhltQYG9Nk78vxgO1c' },
-      { id: 'papaya', cat: 'frutas', name: 'Papaya dulce', nameEn: 'Sweet Papaya', unit: 'unidad', unitEn: 'each', price: 1400, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDuGRqW3NKqx3kCSwBv970HDpZZyJMyVBy2UPHrFCK8fJfVeCNxNRitnOMHnGLyF5_71q_ktCuk8e1hUAElt2OdOfjj8ct_YMW9ImHbp2BCuM0qxsn0TzEKuuhm1a8p2pxdcZrSJRGDz6nQ85KsMmJFvOgmCeZuD0rOX9Hg80K59VIQa3_ZqXOTQCrHPQcrtOB666V6VvJr7a-TxRoa65bk5Boiy6Twf-gzIro8YbYwMKMr335vowoAGU66' },
-      { id: 'mango', cat: 'frutas', name: 'Mango maduro', nameEn: 'Ripe Mango', unit: 'kg', unitEn: 'kg', price: 1200, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDuGRqW3NKqx3kCSwBv970HDpZZyJMyVBy2UPHrFCK8fJfVeCNxNRitnOMHnGLyF5_71q_ktCuk8e1hUAElt2OdOfjj8ct_YMW9ImHbp2BCuM0qxsn0TzEKuuhm1a8p2pxdcZrSJRGDz6nQ85KsMmJFvOgmCeZuD0rOX9Hg80K59VIQa3_ZqXOTQCrHPQcrtOB666V6VvJr7a-TxRoa65bk5Boiy6Twf-gzIro8YbYwMKMr335vowoAGU66' },
-      { id: 'limon', cat: 'frutas', name: 'Limón mesino', nameEn: 'Fresh Limes', unit: 'kg', unitEn: 'kg', price: 1100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBEQBoUkZ2MXOmN58t_55NqCU86WNrsTpYCF3RB-rAlfy_UItanP5KBa9FqQv_4SyU5HKZbno4IXnMqzq9D3Ol0MhhHHQNRv7soi89f3vFt7FcwaEPsCnR8Lz66OsngGuqJUnBb5M8RIfPuRxbVjb9MFuUe9Nlr26TJLt80rXBubAwlmgYaAl9RxrOG15TJWEk5KmExDkFF8pjlGaPHkaq2S4MlDpIOr2u7UvxQTky28pLRIoMCWpXzpR8SHHE' },
-      { id: 'aguacate', cat: 'frutas', name: 'Aguacate', nameEn: 'Avocado', unit: 'unidad', unitEn: 'each', price: 1600, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBEQBoUkZ2MXOmN58t_55NqCU86WNrsTpYCF3RB-rAlfy_UItanP5KBa9FqQv_4SyU5HKZbno4IXnMqzq9D3Ol0MhhHHQNRv7soi89f3vFt7FcwaEPsCnR8Lz66OsngGuqJUnBb5M8RIfPuRxbVjb9MFuUe9Nlr26TJLt80rXBubAwlmgYaAl9RxrOG15TJWEk5KmExDkFF8pjlGaPHkaq2S4MlDpIOr2u7UvxQTky28pLRIoMCWpXzpR8SHHE' },
-      { id: 'culantro', cat: 'hortalizas', name: 'Culantro y lechuga', nameEn: 'Cilantro & Lettuce', unit: 'paquete', unitEn: 'bunch', price: 650, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB7fMNHwLvkZzgXak6i3FOTBQXQpsyloYuj9EEZggnZqSf9wLB6TJtnZJWYC74F3yCZ8C3hIxsm7WAVXXksDPuP0RkaGjIJRVwHKBSQJZuGeW7YAwnA8dFzvOeZI790zJ4XQ2PxtztV3OFwXwXAMCFjmT5Dx9oRAsj1MEKNA4BTj-1TAT8ppkEmniYi_BxnndNr_NVkC2OgqLAynjDZrwoyMFuaWLtDcRYaPcFP83TesMiRcXi9eA0w' },
-      { id: 'huevos', cat: 'huevos', name: 'Huevos frescos de granja', nameEn: 'Fresh Farm Eggs', unit: 'docena', unitEn: 'dozen', price: 2400, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDkxq0l63KfsMRwd50BEjETjw57AAJmtMTPKQjw9X5U7oGOTwzK6wry6ApsZkClKT8BFK0hCIy_V1ZJAzd-p2H3mktVcPTI2zrpFBSxl1h3jau5BcWUkEehjgyfBrZg9ga2W7WcftosHBT9_HkpV8vT0QlXsAOqIi8TwXPZKbN0ODzL6QSZjgjj6OJo_vKQMwNjT8hlEusUgRazadRTl9-D6IX6Gii5OS4UzlFwgdbvn4YwYw' },
-      { id: 'posta-res', cat: 'carnes', name: 'Posta de res San Martín', nameEn: 'San Martín Beef Cut (Vacuum-sealed)', unit: 'kg', unitEn: 'kg', price: 5800, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDFP8odeNSKzOtMt-AW5aK1VH0xa8lSsQRpXSni5BVyS8ZULsMVWqJbhBYHnTT-d4gSYJ9w293gT9ABy3PUjRo_X3kX1J8zQCwZM7Ht06Auu3fOtGT9xrnt5s_3xrooTGVhJkqcQlJ64Vtu8RxT6LujHYI2-EEMU6yo4Fn8B49wQ4SyVSIhlq5Nlvo-NyprkAI5NEzvxkeZotNwareySK20V2oZ-CUH177OITR_EXiqwETLkg' },
-      { id: 'chuleta-cerdo', cat: 'carnes', name: 'Chuleta de cerdo San Martín', nameEn: 'San Martín Pork Chop (Vacuum-sealed)', unit: 'kg', unitEn: 'kg', price: 4200, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDFP8odeNSKzOtMt-AW5aK1VH0xa8lSsQRpXSni5BVyS8ZULsMVWqJbhBYHnTT-d4gSYJ9w293gT9ABy3PUjRo_X3kX1J8zQCwZM7Ht06Auu3fOtGT9xrnt5s_3xrooTGVhJkqcQlJ64Vtu8RxT6LujHYI2-EEMU6yo4Fn8B49wQ4SyVSIhlq5Nlvo-NyprkAI5NEzvxkeZotNwareySK20V2oZ-CUH177OITR_EXiqwETLkg' },
-      { id: 'arroz', cat: 'despensa', name: 'Arroz blanco (1.8 kg)', nameEn: 'White Rice (1.8 kg)', unit: 'paquete', unitEn: 'pack', price: 1450, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC6_X9aiAvDO0Mh6vcTh0aWtrGmSQmgup4sKVKvtXs5hH5xbJgm5MrQjJyT4de_6AmbAX8PPMOI0IPmFp7hzmuLy6ks54VwqYbadQRhy9HzaddQp15ydw1mpPmKxsctLLf0abCQ4fvZs4enjsvZJsptE-8ZLri2kItB8U2RvKGLwyItNy9ZALa0YuRYcr4eoLeV3ajigX8ajVGlUtTUuhaYaU8Rhh6QREGn4EDYsW-q6N7VEaBacv6OlSM' },
-      { id: 'frijoles', cat: 'despensa', name: 'Frijoles negros (900 g)', nameEn: 'Black Beans (900 g)', unit: 'paquete', unitEn: 'pack', price: 1350, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC6_X9aiAvDO0Mh6vcTh0aWtrGmSQmgup4sKVKvtXs5hH5xbJgm5MrQjJyT4de_6AmbAX8PPMOI0IPmFp7hzmuLy6ks54VwqYbadQRhy9HzaddQp15ydw1mpPmKxsctLLf0abCQ4fvZs4enjsvZJsptE-8ZLri2kItB8U2RvKGLwyItNy9ZALa0YuRYcr4eoLeV3ajigX8ajVGlUtTUuhaYaU8Rhh6QREGn4EDYsW-q6N7VEaBacv6OlSM' },
-      { id: 'azucar', cat: 'despensa', name: 'Azúcar blanca (2 kg)', nameEn: 'White Sugar (2 kg)', unit: 'paquete', unitEn: 'pack', price: 1150, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC6_X9aiAvDO0Mh6vcTh0aWtrGmSQmgup4sKVKvtXs5hH5xbJgm5MrQjJyT4de_6AmbAX8PPMOI0IPmFp7hzmuLy6ks54VwqYbadQRhy9HzaddQp15ydw1mpPmKxsctLLf0abCQ4fvZs4enjsvZJsptE-8ZLri2kItB8U2RvKGLwyItNy9ZALa0YuRYcr4eoLeV3ajigX8ajVGlUtTUuhaYaU8Rhh6QREGn4EDYsW-q6N7VEaBacv6OlSM' },
-      { id: 'aceite', cat: 'despensa', name: 'Aceite vegetal (1 L)', nameEn: 'Vegetable Oil (1 L)', unit: 'unidad', unitEn: 'bottle', price: 1850, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC6_X9aiAvDO0Mh6vcTh0aWtrGmSQmgup4sKVKvtXs5hH5xbJgm5MrQjJyT4de_6AmbAX8PPMOI0IPmFp7hzmuLy6ks54VwqYbadQRhy9HzaddQp15ydw1mpPmKxsctLLf0abCQ4fvZs4enjsvZJsptE-8ZLri2kItB8U2RvKGLwyItNy9ZALa0YuRYcr4eoLeV3ajigX8ajVGlUtTUuhaYaU8Rhh6QREGn4EDYsW-q6N7VEaBacv6OlSM' },
-      { id: 'cafe', cat: 'despensa', name: 'Café molido nacional', nameEn: 'Costa Rican Ground Coffee', unit: 'paquete', unitEn: 'pack', price: 2650, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC6_X9aiAvDO0Mh6vcTh0aWtrGmSQmgup4sKVKvtXs5hH5xbJgm5MrQjJyT4de_6AmbAX8PPMOI0IPmFp7hzmuLy6ks54VwqYbadQRhy9HzaddQp15ydw1mpPmKxsctLLf0abCQ4fvZs4enjsvZJsptE-8ZLri2kItB8U2RvKGLwyItNy9ZALa0YuRYcr4eoLeV3ajigX8ajVGlUtTUuhaYaU8Rhh6QREGn4EDYsW-q6N7VEaBacv6OlSM' }
+      { id: 'tomate', cat: 'verduras', name: 'Tomate maduro', nameEn: 'Ripe Tomatoes', unit: 'kg', unitEn: 'kg', price: 1250, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCen3itQk5DyE5uojsspuSeM8aa6Ds5iBWsqqSblMxnSZP7IfwE1CBLBWl49OTJASVz8Kl8MIf-m-h1qtwnPHQ2YOnGyc-7citblE5miVrRBhq1gSAvtbusB34p2nnfOIXX0kMkRSo4YrVmYDLZg-3xUEDBzjLoTm8qpGgbEIt2NTfNL86nOhoo_DsdAPCV5ro4gjdhZJD2VUOE-W4hzKLkXI5FoZ9iXP01L0MCotzJTXbGrBHXblF5aCS0OJM' },
+      { id: 'cebolla', cat: 'verduras', name: 'Cebolla blanca', nameEn: 'White Onions', unit: 'kg', unitEn: 'kg', price: 1100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBD7K3_BBRlN7haXfwdgT-vm5tOAGx88FQNItjd6WSxpYKGw-nuN2NTFZJkZB68P-MLvO3C7p3xMicXx8RjKIDQpr7kFDjEOm4lvasCHKJpeq4X2IpMQe_mKsEf0yDuRJ0n9N7WQ87RK4dSVzItUwZ7s_BXwidCR14H1EN3NzRiyE9rzRgtqJUZQGMPEfmOI9txqufHTTn8XpwE24iO30zyU0lWYD-WyIdbnE-wbO3mnRQc5jWdyLxRlQE' },
+      { id: 'papa', cat: 'tuberculos', name: 'Papa blanca', nameEn: 'White Potatoes', unit: 'kg', unitEn: 'kg', price: 1300, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCYzGTGEMrvb81Qr5yKYX6B1dnIO1tTuP29Ww6h-E0TDH8YF54VQW24rnT8H_svznwXJcRV1UykRc75BituMPlQiGc9ee10iiXYz9r1X7SfueSZ-AkaLAim7Ff6gonrGdXmNBIVl3J2PKH98EELbxUXgOaojegNHo35lME5ygg-jRRnIAdu-Qchmms7-TC1b-hAGWPctf5BYF7Ix8v5GzhxKYlwX6OZI0hWczXfgqinFXBbN-UyhkM' },
+      { id: 'zanahoria', cat: 'verduras', name: 'Zanahoria fresca', nameEn: 'Fresh Carrots', unit: 'kg', unitEn: 'kg', price: 950, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB0zLGzTJ2aUGwOst_NZpmlONIv8vytweOP2MkXQgeBXzvL3FxQZGSVcEa3epJ50qrXwJ5vWvkImBhgSHMGsISm-kB1I_tmLlK7UgWPqOQW_Cu1CHNaG89H3XA95wBP1AKJTMfEaoEBKk6MZzjLvMjl2KGRpGuI01zyRWVmIM_XL7d4jALGGU8wLaIxIyDvlF236a9M69Ba0XMW1cQ0i309vZUjOkAGk1Qr54p6n00qPrxCFDM' },
+      { id: 'chayote', cat: 'verduras', name: 'Chayote tierno', nameEn: 'Tender Chayote', unit: 'unidad', unitEn: 'each', price: 450, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD5kzsetKfZNGnhZMTgVUrKRaKZ9YKtxy9OhdVk7naDaVPYcLMkuCy33Pn8304mvVg4Zb1YWn82yHmqYwThDQdebcAhxPmPzi1RnxvNSO4g9Eoo0XQRRnJjSaum9bClXCwySy_yxIvs8hCJ1P8q4iaxIHueXT-ECChfp1wK0cTlfLS7hKg-OCi-WLLjEG1wOL7-fcD0oi0hN3UF2lzH9YqxwLYJ-l0waC7Abzf38GNSTVbc3EcT3RNG' },
+      { id: 'platano', cat: 'verduras', name: 'Plátano maduro', nameEn: 'Ripe Plantain', unit: 'unidad', unitEn: 'each', price: 350, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBdv_iHfQR_CmkjGPnFO0gmX8IcCd8YJGcKKV6vNzPE_HqAjyNLzL0CRIDZRddVEEk75RnrqQhV4NKm15t14M-nlUISMKuWunQ8JiREaPb5YlctzuvQnXw-w9TqKCYc6QRSwZXULVV4FSJyMnNQsIfgfGBow_Q8wF1SsfQN54q-S12AX98pQ5pA9cvzAbCNT58hZ_hKqtJbeygD9yNtFb003AoH5E3xyaQZLC7X3lreyif0iKsBFSHiAWw9_HM' },
+      { id: 'banano', cat: 'frutas', name: 'Banano criollo', nameEn: 'Sweet Bananas', unit: 'kg', unitEn: 'kg', price: 850, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBdv_iHfQR_CmkjGPnFO0gmX8IcCd8YJGcKKV6vNzPE_HqAjyNLzL0CRIDZRddVEEk75RnrqQhV4NKm15t14M-nlUISMKuWunQ8JiREaPb5YlctzuvQnXw-w9TqKCYc6QRSwZXULVV4FSJyMnNQsIfgfGBow_Q8wF1SsfQN54q-S12AX98pQ5pA9cvzAbCNT58hZ_hKqtJbeygD9yNtFb003AoH5E3xyaQZLC7X3lreyif0iKsBFSHiAWw9_HM' },
+      { id: 'pina', cat: 'frutas', name: 'Piña dulce', nameEn: 'Sweet Pineapple', unit: 'unidad', unitEn: 'each', price: 1650, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBD7K3_BBRlN7haXfwdgT-vm5tOAGx88FQNItjd6WSxpYKGw-nuN2NTFZJkZB68P-MLvO3C7p3xMicXx8RjKIDQpr7kFDjEOm4lvasCHKJpeq4X2IpMQe_mKsEf0yDuRJ0n9N7WQ87RK4dSVzItUwZ7s_BXwidCR14H1EN3NzRiyE9rzRgtqJUZQGMPEfmOI9txqufHTTn8XpwE24iO30zyU0lWYD-WyIdbnE-wbO3mnRQc5jWdyLxRlQE' },
+      { id: 'sandia', cat: 'frutas', name: 'Sandía fresca', nameEn: 'Fresh Watermelon', unit: 'kg', unitEn: 'kg', price: 480, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD2e0nHVde3tzByiEK2jqnCIPMURp22IMLWfeAW2mDRnkMOedypg4eUkQbhhewvGaDQbtEtbqr6R9SCFGHXIdrBq19p9H4Cb2WWLMphxLPBfsy6tEbFIdq4-FSc9M5wreI08lxpZcIuMGimORKMhFk7KqB0hQqDqeVIBm0QUMcEPM9SHITwXVzAGuWt9k9_yud_3eis7PaGfw3UxTs-7woPBRp9Q1cJmDYis_WOXPU0pK52Vb3A9s1iQko' },
+      { id: 'papaya', cat: 'frutas', name: 'Papaya dulce', nameEn: 'Sweet Papaya', unit: 'unidad', unitEn: 'each', price: 1400, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAyG7AEMDEN2DDxubB9vfLxkPF5cH8cm1AT4FrA1xVx3RkKk5O0exgHkE41RkbGBFeOAeQ7i4qD6o-x_CG9QNnEWfLNu1g4xXUe0riHO8SjCxZVqorti2VNqdXL0_Z_VAKWyGzScQG_zxiLv_xHS1PFw4Gad_NXy9iRshMhEBDG7_8NBYwnwu12kBVlqgIzkCmphJGRiTujvuZ9Mlp-HxL4Hy6EShl4LWfYYYcgBU6B2rRoyRtCp3yz3wHD' },
+      { id: 'mango', cat: 'frutas', name: 'Mango maduro', nameEn: 'Ripe Mango', unit: 'kg', unitEn: 'kg', price: 1200, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAyG7AEMDEN2DDxubB9vfLxkPF5cH8cm1AT4FrA1xVx3RkKk5O0exgHkE41RkbGBFeOAeQ7i4qD6o-x_CG9QNnEWfLNu1g4xXUe0riHO8SjCxZVqorti2VNqdXL0_Z_VAKWyGzScQG_zxiLv_xHS1PFw4Gad_NXy9iRshMhEBDG7_8NBYwnwu12kBVlqgIzkCmphJGRiTujvuZ9Mlp-HxL4Hy6EShl4LWfYYYcgBU6B2rRoyRtCp3yz3wHD' },
+      { id: 'limon', cat: 'frutas', name: 'Limón mesino', nameEn: 'Fresh Limes', unit: 'kg', unitEn: 'kg', price: 1100, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBI-nEChoB6fzVxAS4NunB7p1t8Uu_DzzJynJ79GZME8AkqDxrqmRer34B72raQvHSc0dQ6vanQa8Sfi0VLQipNS2BrTzWcCMcYL9W_xA_5A0LX86Fq_4uI68PGxJ_rMbzQT-NTKMbvP_gA2nhB3ZMuzy-O-fMmZRbdMdHYYH5xRqVqIHpJDfUpE3WtNZiZEjl6vWfLIGAX5755YYtIu0zQvZnIg58Ucjou5hsRXc7V8Q4L612CAdIDgtrGA2o' },
+      { id: 'aguacate', cat: 'frutas', name: 'Aguacate', nameEn: 'Avocado', unit: 'unidad', unitEn: 'each', price: 1600, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBI-nEChoB6fzVxAS4NunB7p1t8Uu_DzzJynJ79GZME8AkqDxrqmRer34B72raQvHSc0dQ6vanQa8Sfi0VLQipNS2BrTzWcCMcYL9W_xA_5A0LX86Fq_4uI68PGxJ_rMbzQT-NTKMbvP_gA2nhB3ZMuzy-O-fMmZRbdMdHYYH5xRqVqIHpJDfUpE3WtNZiZEjl6vWfLIGAX5755YYtIu0zQvZnIg58Ucjou5hsRXc7V8Q4L612CAdIDgtrGA2o' },
+      { id: 'culantro', cat: 'hortalizas', name: 'Culantro y lechuga', nameEn: 'Cilantro & Lettuce', unit: 'paquete', unitEn: 'bunch', price: 650, img: 'https://lh3.googleusercontent.com/aida/ALJJyrD5kzsetKfZNGnhZMTgVUrKRaKZ9YKtxy9OhdVk7naDaVPYcLMkuCy33Pn8304mvVg4Zb1YWn82yHmqYwThDQdebcAhxPmPzi1RnxvNSO4g9Eoo0XQRRnJjSaum9bClXCwySy_yxIvs8hCJ1P8q4iaxIHueXT-ECChfp1wK0cTlfLS7hKg-OCi-WLLjEG1wOL7-fcD0oi0hN3UF2lzH9YqxwLYJ-l0waC7Abzf38GNSTVbc3EcT3RNG' },
+      { id: 'huevos', cat: 'huevos', name: 'Huevos frescos de granja', nameEn: 'Fresh Farm Eggs', unit: 'docena', unitEn: 'dozen', price: 2400, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDmjLwKLz7PZ8BrUJeiGMNThIlavzf4LylGOvHd_7KmcLoWq_ryNteIK_tnGocMZyYnQvro3l1xXrnyxyo_Et7TRsivsO2-137Le0GdohQWTlXzPZWOO-opPBSaA7pwe_sQgOVVg2tYl3eQrROllzkLUHN8LrlE_nrU7gRzrPBtBXf6vL453KhCxQwiNvMN8Ucwp0n8nh5KHCEV0ItqjmmkiwY687q5pedQ-n_dF6GXLEYNhg' },
+      { id: 'posta-res', cat: 'carnes', name: 'Posta de res San Martín', nameEn: 'San Martín Beef Cut (Vacuum-sealed)', unit: 'kg', unitEn: 'kg', price: 5800, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBsra7X6pfU0ZQ7QEEMov95PfdulmWTCJ2VStggcqHb7h3uceq_FfqoAJyP55cveRlrcojlTFBsMkoZnhWpu2ZS2OuC4uYCHyLy5xx560yCrcNp6xSI02H-xSHVeDfmwZg8IcfEAtrfRfgq2Z4RJ325lBcU2967JBAbwoFYkw4ublSAuSQv3lhYFAyyPekuQG3GWt6d5SBROfZfudxLigu4fu5vbIjxH0tw_4nRH245Rtbhiw' },
+      { id: 'chuleta-cerdo', cat: 'carnes', name: 'Chuleta de cerdo San Martín', nameEn: 'San Martín Pork Chop (Vacuum-sealed)', unit: 'kg', unitEn: 'kg', price: 4200, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBsra7X6pfU0ZQ7QEEMov95PfdulmWTCJ2VStggcqHb7h3uceq_FfqoAJyP55cveRlrcojlTFBsMkoZnhWpu2ZS2OuC4uYCHyLy5xx560yCrcNp6xSI02H-xSHVeDfmwZg8IcfEAtrfRfgq2Z4RJ325lBcU2967JBAbwoFYkw4ublSAuSQv3lhYFAyyPekuQG3GWt6d5SBROfZfudxLigu4fu5vbIjxH0tw_4nRH245Rtbhiw' },
+      { id: 'arroz', cat: 'despensa', name: 'Arroz blanco (1.8 kg)', nameEn: 'White Rice (1.8 kg)', unit: 'paquete', unitEn: 'pack', price: 1450, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBMjcbJcPX6HHnKWwG5IRsjMr6D4U_sMIVjN4RytBmOOX05Hlu74ywHUBaHAojbMzDgZQ1pSXd-wKWo-NGSU1xiozGkKaI_LH4OtCKWZayRy8Pftels1yCPbuLHd_XHKHN8JQClBHpvFqsAzEvozlSdrkEj4D8ASSXy9fNHYJDmmMpyLK_n7sbOflx7dA8bYHx5aArb7s1WaUVMsfPxADhlhv82rx9n2t9jjjkxk-lmb4-mlXQqYSdWglU' },
+      { id: 'frijoles', cat: 'despensa', name: 'Frijoles negros (900 g)', nameEn: 'Black Beans (900 g)', unit: 'paquete', unitEn: 'pack', price: 1350, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBMjcbJcPX6HHnKWwG5IRsjMr6D4U_sMIVjN4RytBmOOX05Hlu74ywHUBaHAojbMzDgZQ1pSXd-wKWo-NGSU1xiozGkKaI_LH4OtCKWZayRy8Pftels1yCPbuLHd_XHKHN8JQClBHpvFqsAzEvozlSdrkEj4D8ASSXy9fNHYJDmmMpyLK_n7sbOflx7dA8bYHx5aArb7s1WaUVMsfPxADhlhv82rx9n2t9jjjkxk-lmb4-mlXQqYSdWglU' },
+      { id: 'azucar', cat: 'despensa', name: 'Azúcar blanca (2 kg)', nameEn: 'White Sugar (2 kg)', unit: 'paquete', unitEn: 'pack', price: 1150, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBMjcbJcPX6HHnKWwG5IRsjMr6D4U_sMIVjN4RytBmOOX05Hlu74ywHUBaHAojbMzDgZQ1pSXd-wKWo-NGSU1xiozGkKaI_LH4OtCKWZayRy8Pftels1yCPbuLHd_XHKHN8JQClBHpvFqsAzEvozlSdrkEj4D8ASSXy9fNHYJDmmMpyLK_n7sbOflx7dA8bYHx5aArb7s1WaUVMsfPxADhlhv82rx9n2t9jjjkxk-lmb4-mlXQqYSdWglU' },
+      { id: 'aceite', cat: 'despensa', name: 'Aceite vegetal (1 L)', nameEn: 'Vegetable Oil (1 L)', unit: 'unidad', unitEn: 'bottle', price: 1850, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBMjcbJcPX6HHnKWwG5IRsjMr6D4U_sMIVjN4RytBmOOX05Hlu74ywHUBaHAojbMzDgZQ1pSXd-wKWo-NGSU1xiozGkKaI_LH4OtCKWZayRy8Pftels1yCPbuLHd_XHKHN8JQClBHpvFqsAzEvozlSdrkEj4D8ASSXy9fNHYJDmmMpyLK_n7sbOflx7dA8bYHx5aArb7s1WaUVMsfPxADhlhv82rx9n2t9jjjkxk-lmb4-mlXQqYSdWglU' },
+      { id: 'cafe', cat: 'despensa', name: 'Café molido nacional', nameEn: 'Costa Rican Ground Coffee', unit: 'paquete', unitEn: 'pack', price: 2650, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBMjcbJcPX6HHnKWwG5IRsjMr6D4U_sMIVjN4RytBmOOX05Hlu74ywHUBaHAojbMzDgZQ1pSXd-wKWo-NGSU1xiozGkKaI_LH4OtCKWZayRy8Pftels1yCPbuLHd_XHKHN8JQClBHpvFqsAzEvozlSdrkEj4D8ASSXy9fNHYJDmmMpyLK_n7sbOflx7dA8bYHx5aArb7s1WaUVMsfPxADhlhv82rx9n2t9jjjkxk-lmb4-mlXQqYSdWglU' }
     ];
 
     const I18N = {
-      es: {
-        nav_home: "Inicio", nav_products: "Productos", nav_catalog: "Catálogo",
-        cat_page_title: "Catálogo del día",
-        cat_page_sub: "Seleccione la cantidad y agregue sus productos al carrito para pedir por WhatsApp.",
-        search_placeholder: "Buscar tomate, piña, arroz...",
-        add_btn: "Agregar al carrito",
-        footer_slogan: "Del pueblo para el Pueblo",
-        footer_loc: "Nosara, Guanacaste, Costa Rica",
-        footer_hours_h: "Horario",
-        footer_hours_1: "Lunes a sábado: 8:00 am – 7:30 pm",
-        footer_hours_2: "Domingos: 8:00 am – 6:00 pm",
-        footer_contact_h: "Contacto y ubicación",
-        footer_maps: "Cómo llegar (Google Maps)",
-        footer_pay_h: "Métodos de pago",
-        footer_pay_list: "Efectivo · SINPE Móvil · Tarjeta",
-        cart_title: "Su carrito",
-        cart_empty: "Su carrito está vacío, ¡échele un vistazo a lo fresquito de hoy!",
-        cart_browse: "Seguir viendo el catálogo"
+      "es": {
+        "nav_home": "Inicio",
+        "nav_products": "Productos",
+        "nav_catalog": "Catálogo",
+        "hero_badge": "Nosara, Guanacaste · Fresco todos los días",
+        "hero_title": "Del pueblo para el Pueblo",
+        "hero_subtitle": "Frutas, verduras y despensa fresquitas, seleccionadas cada mañana para las familias de Nosara. Calidad honesta y trato cercano.",
+        "hero_cta_products": "Ver productos",
+        "hero_cta_whatsapp": "Pedir por WhatsApp",
+        "about_eyebrow": "Quiénes somos",
+        "about_title": "Su verdulería de confianza en Nosara",
+        "about_p1": "Somos un negocio local con espíritu de comunidad, dedicado a acercar productos frescos, de buena calidad y a precios justos para cada hogar y cocina de Nosara.",
+        "about_p2": "Aquí le atendemos con mucho gusto, como en el barrio de toda la vida: escogemos lo mejor del campo a su mesa y le ayudamos a armar su compra con una sonrisa.",
+        "about_chip_1": "Gente local sirviendo al pueblo",
+        "about_chip_2": "Frescura garantizada",
+        "offer_title": "Qué ofrecemos",
+        "offer_sub": "Todo pensado para hacer su mandado fácil, completo y fresquito.",
+        "offer_1_t": "Frutas y verduras frescas",
+        "offer_1_d": "Surtido diario de temporada, hortalizas, hierbas y tubérculos escogidos a mano.",
+        "offer_2_t": "Canastas listas",
+        "offer_2_d": "Opciones prácticas para la semana, celebraciones o para descubrir frutas tropicales.",
+        "offer_3_t": "Carnes y despensa",
+        "offer_3_d": "Carnes San Martín empacadas al vacío, huevos de granja y abarrotes esenciales.",
+        "offer_4_t": "Delivery en Nosara",
+        "offer_4_d": "Llevamos su pedido hasta la puerta de su casa o negocio, o se lo alistamos para retirar.",
+        "offer_5_t": "Venta al detalle y al por mayor",
+        "offer_5_d": "Atendemos tanto la compra diaria de su familia como pedidos para restaurantes y sodas.",
+        "why_title": "Por qué elegirnos",
+        "why_sub": "Pura vida en cada compra: sencillo, cercano y siempre fresco.",
+        "why_1_t": "Frescura diaria",
+        "why_1_d": "Producto recién llegado para que rinda más en su cocina.",
+        "why_2_t": "Gente local",
+        "why_2_d": "Atención amable y honesta de vecinos de Nosara.",
+        "why_3_t": "Precios justos",
+        "why_3_d": "Buen precio todos los días, sin complicaciones.",
+        "why_4_t": "Pedido fácil por WhatsApp",
+        "why_4_d": "Arme su carrito aquí y envíelo directo en un toque.",
+        "steps_title": "Cómo pedir en 3 pasos",
+        "steps_sub": "Sin cuentas ni contraseñas. Rápido para toda la familia.",
+        "step_1_t": "Elegí tus productos",
+        "step_1_d": "Explorá las canastas listas o el catálogo por kilo, unidad o paquete.",
+        "step_2_t": "Enviá tu pedido por WhatsApp",
+        "step_2_d": "Tu lista sale lista con el total en colones para confirmar con nosotros.",
+        "step_3_t": "Retirá en el local o recibilo en tu casa",
+        "step_3_d": "Pasá por el mercado en Nosara o coordiná el delivery a tu dirección.",
+        "hours_title": "Horario",
+        "hours_desc": "Abiertos todos los días de la semana para que nunca falte lo fresco en su mesa.",
+        "hours_wk_label": "Lunes a sábado",
+        "hours_sun_label": "Domingos",
+        "hours_pay_title": "Métodos de pago",
+        "hours_pay_list": "Efectivo · SINPE Móvil · Tarjeta",
+        "location_title": "Dónde estamos",
+        "location_desc": "Nosara, Guanacaste, Costa Rica. Fácil acceso y parqueo frente al local.",
+        "location_btn": "Cómo llegar",
+        "comm_badge": "Comunidad Alonso",
+        "comm_title": "Enterate primero de las novedades y ofertas.",
+        "comm_desc": "Unite a nuestro grupo de WhatsApp para recibir los precios de la semana, fruta recién llegada y canastas especiales.",
+        "comm_qr_caption": "Escanear o hacer clic",
+        "comm_mobile_btn": "Unirme al grupo",
+        "footer_slogan": "Del pueblo para el Pueblo",
+        "footer_loc": "Nosara, Guanacaste, Costa Rica",
+        "footer_hours_h": "Horario",
+        "footer_hours_1": "Lunes a sábado: 8:00 am – 7:30 pm",
+        "footer_hours_2": "Domingos: 8:00 am – 6:00 pm",
+        "footer_contact_h": "Contacto y ubicación",
+        "footer_maps": "Cómo llegar (Google Maps)",
+        "footer_pay_h": "Métodos de pago",
+        "footer_pay_list": "Efectivo · SINPE Móvil · Tarjeta",
+        "cart_title": "Su carrito",
+        "cart_empty": "Su carrito está vacío, ¡échele un vistazo a lo fresquito de hoy!",
+        "cart_browse": "Ir al catálogo",
+        "prod_title": "Nuestros Productos",
+        "prod_intro": "Todo lo que su mesa necesita, fresquito y a buen precio.",
+        "cat_heading": "Explore por categoría",
+        "cat_sub": "Toque cualquier sección para ver los precios y agregar al carrito.",
+        "cat_view_all": "Ver catálogo completo",
+        "cat_1_t": "Frutas",
+        "cat_1_d": "Dulces, jugosas y de temporada",
+        "cat_2_t": "Verduras",
+        "cat_2_d": "La base fresca para su cocina diaria",
+        "cat_3_t": "Hortalizas y hierbas",
+        "cat_3_d": "Hojas verdes, culantro y sabores frescos",
+        "cat_4_t": "Tubérculos",
+        "cat_4_d": "Papa, yuca, camote y raíces del campo",
+        "cat_5_t": "Huevos",
+        "cat_5_d": "Frescos de granja, por docena o cartón",
+        "cat_6_t": "Carnes",
+        "cat_6_d": "Empacadas al vacío, listas para llevar",
+        "cat_7_t": "Despensa",
+        "cat_7_d": "Arroz, frijoles, salsa Lizano, aceite, café y básicos del hogar",
+        "baskets_badge": "Elección en un toque",
+        "baskets_title": "Canastas listas para su hogar",
+        "baskets_sub": "Armadas con lo mejor del día para ahorrarle tiempo.",
+        "b1_t": "Canasta de Todos los Días",
+        "b1_d": "Frutas y verduras típicas para la cocina diaria costarricense.",
+        "b2_t": "Canasta Navideña",
+        "b2_d": "Ingredientes tradicionales para tamales y platillos navideños de Guanacaste.",
+        "b3_t": "Canasta Exótica",
+        "b3_d": "Frutas tropicales y poco comunes que encantan a quienes nos visitan.",
+        "add_to_cart": "Agregar al carrito",
+        "baskets_note": "¿Quiere cambiar algo? Escríbanos por WhatsApp y la armamos a su gusto.",
+        "meat_badge": "Calidad certificada",
+        "meat_title": "Punto de venta autorizado de Carnes San Martin",
+        "meat_desc": "Carnes empacadas al vacío, frescas y listas para cocinar o congelar con toda tranquilidad.",
+        "meat_btn": "Ver cortes disponibles",
+        "cat_page_title": "Catálogo del día",
+        "cat_page_sub": "Seleccione la cantidad y agregue sus productos al carrito para pedir por WhatsApp.",
+        "search_placeholder": "Buscar tomate, piña, arroz...",
+        "add_btn": "Agregar al carrito",
+        "cart_browse_cat": "Seguir viendo el catálogo"
       },
-      en: {
-        nav_home: "Home", nav_products: "Products", nav_catalog: "Catalog",
-        cat_page_title: "Today's Catalog",
-        cat_page_sub: "Choose your quantities and add items to your cart to order via WhatsApp.",
-        search_placeholder: "Search tomatoes, pineapple, rice...",
-        add_btn: "Add to cart",
-        footer_slogan: "From the community, for the community",
-        footer_loc: "Nosara, Guanacaste, Costa Rica",
-        footer_hours_h: "Hours",
-        footer_hours_1: "Mon – Sat: 8:00 am – 7:30 pm",
-        footer_hours_2: "Sun: 8:00 am – 6:00 pm",
-        footer_contact_h: "Contact & location",
-        footer_maps: "Get directions (Google Maps)",
-        footer_pay_h: "Payment methods",
-        footer_pay_list: "Cash · SINPE Móvil · Card",
-        cart_title: "Your cart",
-        cart_empty: "Your cart is empty—take a look at today's fresh picks!",
-        cart_browse: "Keep browsing"
+      "en": {
+        "nav_home": "Home",
+        "nav_products": "Products",
+        "nav_catalog": "Catalog",
+        "hero_badge": "Nosara, Guanacaste · Fresh every day",
+        "hero_title": "Del pueblo para el Pueblo",
+        "hero_subtitle": "Fresh fruits, vegetables, and pantry staples handpicked every morning for Nosara families. Honest quality and friendly service.",
+        "hero_cta_products": "Browse products",
+        "hero_cta_whatsapp": "Order on WhatsApp",
+        "about_eyebrow": "Who we are",
+        "about_title": "Your trusted neighborhood market in Nosara",
+        "about_p1": "We are a local, community-minded market dedicated to bringing fresh, quality produce and fair prices to every home and kitchen in Nosara.",
+        "about_p2": "We serve you gladly, just like the neighborhood market you grew up with: bringing the best from the farm to your table with a smile.",
+        "about_chip_1": "Local people serving locals",
+        "about_chip_2": "Guaranteed freshness",
+        "offer_title": "What we offer",
+        "offer_sub": "Everything designed to make your grocery run easy, complete, and fresh.",
+        "offer_1_t": "Fresh fruits & vegetables",
+        "offer_1_d": "Daily seasonal produce, greens, herbs, and root vegetables picked by hand.",
+        "offer_2_t": "Ready-made baskets",
+        "offer_2_d": "Convenient bundles for the week, celebrations, or discovering tropical fruits.",
+        "offer_3_t": "Meats & pantry",
+        "offer_3_d": "Vacuum-sealed Carnes San Martín cuts, farm eggs, and everyday pantry staples.",
+        "offer_4_t": "Local delivery in Nosara",
+        "offer_4_d": "We deliver straight to your home or business, or pack your order for quick pickup.",
+        "offer_5_t": "Retail & wholesale",
+        "offer_5_d": "We serve both daily family shopping and bulk orders for local restaurants.",
+        "why_title": "Why choose us",
+        "why_sub": "Pura vida in every order: simple, friendly, and always fresh.",
+        "why_1_t": "Daily freshness",
+        "why_1_d": "Fresh arrivals so your produce tastes better and lasts longer.",
+        "why_2_t": "Local people",
+        "why_2_d": "Warm, honest service from your neighbors in Nosara.",
+        "why_3_t": "Fair prices",
+        "why_3_d": "Honest everyday pricing with no surprises.",
+        "why_4_t": "Easy WhatsApp ordering",
+        "why_4_d": "Build your cart here and send it straight to us in one tap.",
+        "steps_title": "How to order in 3 steps",
+        "steps_sub": "No accounts or passwords. Simple for all ages.",
+        "step_1_t": "Pick your products",
+        "step_1_d": "Browse ready-made baskets or our catalog by kilo, unit, or pack.",
+        "step_2_t": "Send your order on WhatsApp",
+        "step_2_d": "Your itemized list and colones total are ready to confirm with us.",
+        "step_3_t": "Pick up in store or get delivery",
+        "step_3_d": "Stop by the market in Nosara or schedule delivery to your door.",
+        "hours_title": "Store hours",
+        "hours_desc": "Open every day of the week so your kitchen never runs short on fresh food.",
+        "hours_wk_label": "Monday to Saturday",
+        "hours_sun_label": "Sundays",
+        "hours_pay_title": "Payment methods",
+        "hours_pay_list": "Cash · SINPE Móvil · Card",
+        "location_title": "Where to find us",
+        "location_desc": "Nosara, Guanacaste, Costa Rica. Easy access and parking right out front.",
+        "location_btn": "Get directions",
+        "comm_badge": "Alonso Community",
+        "comm_title": "Be the first to hear about specials and fresh arrivals.",
+        "comm_desc": "Join our WhatsApp group for weekly prices, just-arrived tropical fruit, and special baskets.",
+        "comm_qr_caption": "Scan or click to join",
+        "comm_mobile_btn": "Join the group",
+        "footer_slogan": "From the community, for the community",
+        "footer_loc": "Nosara, Guanacaste, Costa Rica",
+        "footer_hours_h": "Hours",
+        "footer_hours_1": "Mon – Sat: 8:00 am – 7:30 pm",
+        "footer_hours_2": "Sun: 8:00 am – 6:00 pm",
+        "footer_contact_h": "Contact & location",
+        "footer_maps": "Get directions (Google Maps)",
+        "footer_pay_h": "Payment methods",
+        "footer_pay_list": "Cash · SINPE Móvil · Card",
+        "cart_title": "Your cart",
+        "cart_empty": "Your cart is empty—take a look at today's fresh picks!",
+        "cart_browse": "Go to catalog",
+        "prod_title": "Our Products",
+        "prod_intro": "Everything your table needs, fresh and at a fair price.",
+        "cat_heading": "Browse by category",
+        "cat_sub": "Tap any section to see prices and add items to your cart.",
+        "cat_view_all": "View full catalog",
+        "cat_1_t": "Fruits",
+        "cat_1_d": "Sweet, juicy, and in season",
+        "cat_2_t": "Vegetables",
+        "cat_2_d": "Fresh staples for everyday cooking",
+        "cat_3_t": "Greens & herbs",
+        "cat_3_d": "Crisp leaves, cilantro, and fresh aromatics",
+        "cat_4_t": "Root vegetables",
+        "cat_4_d": "Potatoes, yuca, sweet potato, and roots",
+        "cat_5_t": "Eggs",
+        "cat_5_d": "Fresh farm eggs by the dozen or carton",
+        "cat_6_t": "Meats",
+        "cat_6_d": "Vacuum-sealed cuts, ready to cook",
+        "cat_7_t": "Pantry",
+        "cat_7_d": "Rice, beans, Salsa Lizano, cooking oil, coffee, and essentials",
+        "baskets_badge": "One-tap choice",
+        "baskets_title": "Ready-made baskets for your home",
+        "baskets_sub": "Packed with today's best picks to save you time.",
+        "b1_t": "Everyday Costa Rican Basket",
+        "b1_d": "Typical fruits and vegetables for daily Costa Rican home cooking.",
+        "b2_t": "Guanacaste Christmas Basket",
+        "b2_d": "Traditional ingredients for tamales and Guanacaste holiday dishes.",
+        "b3_t": "Tropical Exotic Basket",
+        "b3_d": "Tropical and lesser-known fruits that visitors love discovering.",
+        "add_to_cart": "Add to cart",
+        "baskets_note": "Want to swap something? Message us on WhatsApp and we'll customize it for you.",
+        "meat_badge": "Certified quality",
+        "meat_title": "Authorized Carnes San Martin point of sale",
+        "meat_desc": "Vacuum-sealed fresh meats, ready to cook or store with complete confidence.",
+        "meat_btn": "See available cuts",
+        "cat_page_title": "Today's Catalog",
+        "cat_page_sub": "Choose your quantities and add items to your cart to order via WhatsApp.",
+        "search_placeholder": "Search tomatoes, pineapple, rice...",
+        "add_btn": "Add to cart",
+        "cart_browse_cat": "Keep browsing"
       }
+    };
+
+    const LIST_I18N = {
+      "es": {
+        "b1_list": [
+          "Tomate, cebolla, papa y zanahoria",
+          "Chayote tierno y plátano maduro",
+          "Banano, limón mesino y culantro"
+        ],
+        "b2_list": [
+          "Hojas de plátano y masa fresca",
+          "Chile dulce, ajo, cebolla y culantro",
+          "Papa, zanahoria y condimentos típicos"
+        ],
+        "b3_list": [
+          "Mamón chino, maracuyá y carambola",
+          "Papaya dulce, mango y piña madura",
+          "Selección tropical de temporada"
+        ]
+      },
+      "en": {
+        "b1_list": [
+          "Tomatoes, onions, potatoes & carrots",
+          "Tender chayote & ripe plantains",
+          "Bananas, limes & fresh cilantro"
+        ],
+        "b2_list": [
+          "Plantain leaves & fresh corn masa",
+          "Sweet pepper, garlic, onion & cilantro",
+          "Potatoes, carrots & traditional spices"
+        ],
+        "b3_list": [
+          "Rambutan, passionfruit & starfruit",
+          "Sweet papaya, mango & ripe pineapple",
+          "Seasonal tropical selection"
+        ]
+      }
+    };
+
+    const PAGE_TITLES = {
+      inicio: 'Inicio — Alonso Frutas y Verduras #3',
+      productos: 'Nuestros Productos — Alonso Frutas y Verduras #3',
+      catalogo: 'Catálogo — Alonso Frutas y Verduras #3'
+    };
+    const NAV_ON = {
+      desktop: 'font-label text-label-lg text-primary border-b-2 border-tomato-red py-1',
+      mobile: 'min-h-[44px] px-gutter-md rounded-md bg-primary-container text-on-primary-container font-label text-label-lg flex items-center'
+    };
+    const NAV_OFF = {
+      desktop: 'font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change',
+      mobile: 'min-h-[44px] px-gutter-md rounded-md text-on-surface hover:bg-surface-container-low font-label text-label-lg flex items-center'
     };
 
     let currentLang = 'es';
@@ -318,10 +1116,41 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       if (savedLang === 'en' || savedLang === 'es') currentLang = savedLang;
     } catch (e) {}
 
-    const urlParams = new URLSearchParams(window.location.search);
-    let activeCategory = urlParams.get('cat') || 'todos';
+    let currentPage = 'inicio';
+    let activeCategory = 'todos';
     const cardQtys = {};
     PRODUCTS.forEach(p => { cardQtys[p.id] = 1; });
+
+    // ---------- Navegación entre "páginas" (hash: #/inicio, #/productos, #/catalogo?cat=frutas) ----------
+    function parseRoute() {
+      const raw = (location.hash || '').replace(/^#\/?/, '');
+      const [pagePart, query = ''] = raw.split('?');
+      const page = ['inicio', 'productos', 'catalogo'].includes(pagePart) ? pagePart : 'inicio';
+      return { page, params: new URLSearchParams(query) };
+    }
+
+    function renderRoute() {
+      const { page, params } = parseRoute();
+      currentPage = page;
+      document.querySelectorAll('[data-page]').forEach(el => {
+        el.style.display = el.getAttribute('data-page') === page ? 'flex' : 'none';
+      });
+      document.querySelectorAll('[data-nav]').forEach(a => {
+        const style = a.getAttribute('data-nav-style');
+        const on = a.getAttribute('data-nav') === page;
+        a.className = on ? NAV_ON[style] : NAV_OFF[style];
+        if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      });
+      document.title = PAGE_TITLES[page];
+      if (page === 'catalogo') {
+        const cat = params.get('cat');
+        activeCategory = CATEGORIES.some(c => c.id === cat) ? cat : 'todos';
+        renderChips();
+        renderCatalog();
+      }
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener('hashchange', renderRoute);
 
     function setLanguage(lang) {
       currentLang = lang;
@@ -337,6 +1166,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         const key = el.getAttribute('data-i18n');
         if (I18N[lang][key]) el.textContent = I18N[lang][key];
       });
+      document.querySelectorAll('[data-i18n-list]').forEach(ul => {
+        const key = ul.getAttribute('data-i18n-list');
+        if (LIST_I18N[lang][key]) {
+          ul.innerHTML = LIST_I18N[lang][key].map(li => `<li>${li}</li>`).join('');
+        }
+      });
       const searchInput = document.getElementById('catalog-search');
       if (searchInput) searchInput.placeholder = I18N[lang].search_placeholder;
       renderChips();
@@ -346,6 +1181,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     function setCategory(cat) {
       activeCategory = cat;
+      // Mantiene la URL en sincronía sin recargar ni disparar hashchange
+      try { history.replaceState(null, '', cat === 'todos' ? '#/catalogo' : '#/catalogo?cat=' + cat); } catch (e) {}
       renderChips();
       renderCatalog();
     }
@@ -431,55 +1268,75 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
 
     function getCart() {
-      try { return JSON.parse(localStorage.getItem('alonso_cart') || '[]'); } catch (e) { return []; }
+      try {
+        return JSON.parse(localStorage.getItem('alonso_cart') || '[]');
+      } catch (e) {
+        return [];
+      }
     }
+
     function saveCart(cart) {
       try { localStorage.setItem('alonso_cart', JSON.stringify(cart)); } catch (e) {}
       updateCartBadge();
     }
+
     function updateCartBadge() {
-      const total = getCart().reduce((s, i) => s + i.qty, 0);
+      const cart = getCart();
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
       const badge = document.getElementById('header-cart-count');
-      if (badge) badge.textContent = total;
+      if (badge) badge.textContent = totalItems;
     }
+
     function updateCartQty(id, delta) {
-      const cart = getCart().map(i => i.id === id ? { ...i, qty: i.qty + delta } : i).filter(i => i.qty > 0);
+      let cart = getCart();
+      cart = cart.map(item => item.id === id ? { ...item, qty: item.qty + delta } : item).filter(item => item.qty > 0);
       saveCart(cart);
       renderCartDrawer();
     }
-    function formatCRC(n) { return '₡' + Number(n).toLocaleString('es-CR'); }
+
+    function formatCRC(amount) {
+      return '₡' + Number(amount).toLocaleString('es-CR');
+    }
 
     function renderCartDrawer() {
       const body = document.getElementById('cart-drawer-body');
       if (!body) return;
       const cart = getCart();
       const isEn = currentLang === 'en';
-      if (!cart.length) {
+
+      if (cart.length === 0) {
         body.innerHTML = `
           <div class="flex-1 flex flex-col items-center justify-center text-center gap-gutter-md py-12">
             <div class="w-16 h-16 rounded-full bg-fresh-container text-on-fresh-container flex items-center justify-center">
               <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shopping_basket</span>
             </div>
             <p class="font-body text-body-lg text-on-surface-variant max-w-xs">${I18N[currentLang].cart_empty}</p>
-            <button type="button" onclick="closeCartDrawer()" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-2.5 rounded-md bg-tomato-red text-on-tomato-red font-label text-label-lg">${I18N[currentLang].cart_browse}</button>
-          </div>`;
+            <a href="#/catalogo" onclick="closeCartDrawer()" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-2.5 rounded-md bg-tomato-red text-on-tomato-red font-label text-label-lg">
+              ${I18N[currentLang][currentPage === 'catalogo' ? 'cart_browse_cat' : 'cart_browse']}
+            </a>
+          </div>
+        `;
         return;
       }
-      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+
+      const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const itemsHtml = cart.map(item => `
+        <div class="flex items-center justify-between gap-gutter-sm py-3 border-b border-outline-variant">
+          <div class="flex-1 min-w-0">
+            <p class="font-title text-title-md text-on-surface truncate">${isEn ? (item.nameEn || item.name) : item.name}</p>
+            <p class="font-body text-body-sm text-on-surface-variant tabular-nums">${formatCRC(item.price)} · ${isEn ? (item.unitEn || item.unit) : item.unit}</p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="updateCartQty('${item.id}', -1)" class="w-9 h-9 rounded-full bg-surface-container-low text-on-surface font-label text-label-lg flex items-center justify-center">–</button>
+            <span class="w-6 text-center font-label text-label-md tabular-nums">${item.qty}</span>
+            <button type="button" onclick="updateCartQty('${item.id}', 1)" class="w-9 h-9 rounded-full bg-surface-container-low text-on-surface font-label text-label-lg flex items-center justify-center">+</button>
+          </div>
+          <p class="font-title text-title-md text-primary tabular-nums w-20 text-right shrink-0">${formatCRC(item.price * item.qty)}</p>
+        </div>
+      `).join('');
+
       body.innerHTML = `
-        <div class="flex flex-col">${cart.map(i => `
-          <div class="flex items-center justify-between gap-gutter-sm py-3 border-b border-outline-variant">
-            <div class="flex-1 min-w-0">
-              <p class="font-title text-title-md text-on-surface truncate">${isEn ? (i.nameEn || i.name) : i.name}</p>
-              <p class="font-body text-body-sm text-on-surface-variant tabular-nums">${formatCRC(i.price)} · ${isEn ? (i.unitEn || i.unit) : i.unit}</p>
-            </div>
-            <div class="flex items-center gap-2 shrink-0">
-              <button type="button" onclick="updateCartQty('${i.id}', -1)" class="w-9 h-9 rounded-full bg-surface-container-low text-on-surface font-label text-label-lg flex items-center justify-center">–</button>
-              <span class="w-6 text-center font-label text-label-md tabular-nums">${i.qty}</span>
-              <button type="button" onclick="updateCartQty('${i.id}', 1)" class="w-9 h-9 rounded-full bg-surface-container-low text-on-surface font-label text-label-lg flex items-center justify-center">+</button>
-            </div>
-            <p class="font-title text-title-md text-primary tabular-nums w-20 text-right shrink-0">${formatCRC(i.price * i.qty)}</p>
-          </div>`).join('')}</div>
+        <div class="flex flex-col">${itemsHtml}</div>
         <div class="flex items-center justify-between py-2 bg-surface-container-low px-gutter-md rounded-md">
           <span class="font-title text-title-lg text-on-surface">${isEn ? 'Estimated total' : 'Total estimado'}</span>
           <span class="font-headline text-headline-sm text-primary tabular-nums">${formatCRC(total)}</span>
@@ -525,18 +1382,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
           <div>
             <label class="block font-label text-label-md text-on-surface mb-1">${isEn ? 'Comments' : 'Comentarios'}</label>
-            <textarea id="co-comments" rows="2" placeholder="${isEn ? 'Notes...' : 'Notas adicionales...'}" class="w-full rounded-md border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md"></textarea>
+            <textarea id="co-comments" rows="2" placeholder="${isEn ? 'Ripeness preference, notes...' : 'Si prefiere fruta madura o pintona...'}" class="w-full rounded-md border-outline-variant bg-surface-container-lowest text-on-surface font-body text-body-md"></textarea>
           </div>
           <button type="submit" class="w-full min-h-[48px] px-gutter-lg py-3 rounded-md bg-whatsapp-green text-on-whatsapp-green font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm shadow-sm hover:opacity-90">
             <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
             <span>${isEn ? 'Send order on WhatsApp' : 'Enviar pedido por WhatsApp'}</span>
           </button>
-        </form>`;
+        </form>
+      `;
     }
 
     function toggleDeliveryAddress(show) {
-      const w = document.getElementById('co-address-wrap');
-      if (w) w.classList.toggle('hidden', !show);
+      const wrap = document.getElementById('co-address-wrap');
+      if (wrap) wrap.classList.toggle('hidden', !show);
     }
 
     function submitWhatsAppOrder(e) {
@@ -550,29 +1408,53 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const time = document.getElementById('co-time').value.trim();
       const payment = document.getElementById('co-payment').value;
       const comments = document.getElementById('co-comments').value.trim();
-      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const total = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+
       const lines = [
         'Hola Alonso Frutas y Verduras #3, quiero hacer este pedido:',
-        `Nombre: ${name}`, `Teléfono: ${phone}`,
+        `Nombre: ${name}`,
+        `Teléfono: ${phone}`,
         `Modalidad: ${mode === 'delivery' ? 'Delivery' : 'Retiro en el local'}`,
         mode === 'delivery' && address ? `Dirección: ${address}` : null,
         time ? `Hora preferida: ${time}` : null,
-        `Pago: ${payment}`, '', 'Productos:',
+        `Pago: ${payment}`,
+        '',
+        'Productos:',
         ...cart.map(i => `- ${i.qty}x ${i.name} (${formatCRC(i.price * i.qty)})`),
-        '', `Total estimado: ${formatCRC(total)}`,
+        '',
+        `Total estimado: ${formatCRC(total)}`,
         comments ? `Comentarios: ${comments}` : null
       ].filter(Boolean).join('\n');
+
       window.open('https://wa.me/50684889444?text=' + encodeURIComponent(lines), '_blank');
     }
 
-    function openCartDrawer() { renderCartDrawer(); document.getElementById('cart-drawer').showModal(); }
-    function closeCartDrawer() { document.getElementById('cart-drawer').close(); }
-    function openMobileMenu() { document.getElementById('mobile-menu-dialog').showModal(); }
-    function closeMobileMenu() { document.getElementById('mobile-menu-dialog').close(); }
+    function addBasket(id, nameEs, nameEn, price) {
+      const cart = getCart();
+      const existing = cart.find(i => i.id === id);
+      if (existing) existing.qty += 1;
+      else cart.push({ id, name: nameEs, nameEn, unit: 'canasta', unitEn: 'basket', price, qty: 1 });
+      saveCart(cart);
+      openCartDrawer();
+    }
+
+    function openCartDrawer() {
+      renderCartDrawer();
+      document.getElementById('cart-drawer').showModal();
+    }
+    function closeCartDrawer() {
+      document.getElementById('cart-drawer').close();
+    }
+    function openMobileMenu() {
+      document.getElementById('mobile-menu-dialog').showModal();
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobile-menu-dialog').close();
+    }
 
     setLanguage(currentLang);
     updateCartBadge();
+    renderRoute();
   </script>
-
 
 </body></html>
