@@ -106,6 +106,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    /* ===== Ajustes solo para celular (<640px). Escritorio/tablet no cambian ===== */
+    html { overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+    @media (max-width: 639px) {
+      header.sticky > div { gap: 8px; }
+      header.sticky > div > a { min-width: 0; flex-shrink: 1; }
+      header.sticky > div > a img { height: 40px; width: auto; max-width: 128px; }
+      header.sticky > div > div { gap: 6px; flex-shrink: 0; }
+      header.sticky [data-lang-btn] { min-height: 32px; padding-left: 10px; padding-right: 10px; }
+      header.sticky button[onclick="openCartDrawer()"] { min-width: 44px; padding-left: 10px; padding-right: 10px; }
+    }
+    @media (max-width: 359px) {
+      header.sticky > div > a img { height: 34px; max-width: 96px; }
+      header.sticky [data-lang-btn] { padding-left: 8px; padding-right: 8px; }
+    }
+  </style>
 </head>
 <body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
